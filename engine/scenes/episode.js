@@ -425,7 +425,7 @@ const UI = {
     s += `<rect x="-250" y="-470" width="500" height="900" rx="60" fill="#1C1C24" stroke="${O}" stroke-width="${SW}"/><rect x="-224" y="-440" width="448" height="840" rx="40" fill="url(#screenG)"/>`;
     s += T(-180, -395, '09:41', { size: 28, wt: 700, fill: '#fff', anc: 'start' }) + `<rect x="130" y="-418" width="50" height="24" rx="6" fill="none" stroke="#fff" stroke-width="3"/><rect x="134" y="-414" width="34" height="16" fill="#7BC47F"/>`;
     const nT = clamp(lt / 0.25), y = lerp(-520, -300, ease.outBack(nT));
-    const money = /^\+/.test(txt) || /ТӨЛЕНДІ|\$/.test(txt), bad = /БАНК|БЕЛГІСІЗ|ДЕТЕКТИВ/.test(txt);
+    const money = /^\+/.test(txt) || /ТӨЛЕНДІ|\$/.test(txt), bad = /БАНК|БЕЛГІСІЗ НӨМІР|ДЕТЕКТИВ/.test(txt);
     const acc = bad ? '#E8453C' : money ? '#3FBF6A' : /НҰРЛАН TV/.test(txt) ? '#E8453C' : '#4D7CC4';
     s += `<g transform="translate(0,${y})"><rect x="-205" y="-60" width="410" height="${parts.length > 1 ? 360 : 250}" rx="26" fill="#F4F4F8" stroke="${O}" stroke-width="4"/>
       <rect x="-180" y="-38" width="56" height="56" rx="14" fill="${acc}"/>${T(-152, 2, /НҰРЛАН/.test(txt) ? '▶' : bad ? '!' : '₸', { size: 34, fill: '#fff' })}
