@@ -1,0 +1,8 @@
+frame:0    pts:46080   pts_time:3.75
+lavfi.scd.mafd=45.206
+lavfi.scd.score=45.168
+lavfi.scd.time=3.75
+frame:1    pts:82432   pts_time:6.70833
+lavfi.scd.mafd=8.269
+lavfi.scd.score=8.243
+lavfi.scd.time=6.70833
