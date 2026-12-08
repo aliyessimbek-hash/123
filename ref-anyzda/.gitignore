@@ -4,3 +4,4 @@ analysis/**/frames/
 build/*/out/parts/
 build/*/out/*.mp4
 build/*/out/*.wav
+build/*/out/*.log
