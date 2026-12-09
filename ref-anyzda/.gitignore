@@ -5,3 +5,6 @@ build/*/out/parts/
 build/*/out/*.mp4
 build/*/out/*.wav
 build/*/out/*.log
+build/*/out/qa*/
+build/*/out/thumb/
+build/*/voice/status_*.json

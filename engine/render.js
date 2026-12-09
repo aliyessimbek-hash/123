@@ -1,4 +1,4 @@
-// node render.js <scene.js> <out.mp4> [--from s] [--to s] [--scale 1]
+// node render.js <scene.js[,ext.js]> <out.mp4> [--from s] [--to s] [--scale 1]
 const { chromium } = require('playwright');
 const { spawn } = require('child_process');
 const path = require('path'), fs = require('fs');
@@ -7,7 +7,7 @@ const opt = {}; for (let i = 0; i < rest.length; i += 2) opt[rest[i].replace(/^-
 const fontCss = ['oswald/700.css', 'montserrat/800.css', 'montserrat/900.css', 'montserrat/700.css', 'jetbrains-mono/400.css']
   .map(f => `<link rel="stylesheet" href="file://${path.resolve(__dirname, 'node_modules/@fontsource', f)}">`).join('');
 const html = `<!doctype html><html><head><meta charset="utf-8">${fontCss}<style>html,body{margin:0;background:#000;overflow:hidden}</style></head>
-<body><div id="v"></div><script src="file://${path.resolve(__dirname, 'lib.js')}"></script>${process.env.PRE ? `<script src="file://${path.resolve(process.env.PRE)}"></script>` : ''}<script src="file://${path.resolve(scene)}"></script></body></html>`;
+<body><div id="v"></div><script src="file://${path.resolve(__dirname, 'lib.js')}"></script>${process.env.PRE ? `<script src="file://${path.resolve(process.env.PRE)}"></script>` : ''}${scene.split(',').map(f => `<script src="file://${path.resolve(f)}"></script>`).join('')}</body></html>`;
 const tmp = path.join(__dirname, `.render${process.pid}.html`); fs.writeFileSync(tmp, html);
 (async () => {
   const browser = await chromium.launch();
