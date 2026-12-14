@@ -1,0 +1,37 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter Display Black,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,7,3,8,60,60,1330,1
+Style: Top,Inter Display Black,88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,9,4,8,40,40,250,1
+Style: Top2,Inter Display Black,124,&H003CE2FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,11,5,8,40,40,360,1
+Style: Cta,Inter Display Black,46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,5,2,8,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:42.00,Top,,0,0,0,,СУПЕРМЕН
+Dialogue: 0,0:00:00.00,0:00:42.00,Top2,,0,0,0,,{\fad(0,0)}VS ҚИЯМЕТ
+Dialogue: 0,0:00:00.00,0:00:42.00,Cta,,0,0,0,,ТОЛЫҚ ВИДЕО — АРНАДА
+Dialogue: 1,0:00:00.11,0:00:03.55,Sub,,0,0,0,,Бірнеше жылдан кейін жер\Nастынан құбыжық шығады.
+Dialogue: 1,0:00:03.59,0:00:04.99,Sub,,0,0,0,,Оның аты жоқ.
+Dialogue: 1,0:00:05.03,0:00:07.47,Sub,,0,0,0,,Халық оны Қиямет деп\Nатайды.
+Dialogue: 1,0:00:07.51,0:00:09.71,Sub,,0,0,0,,Ол ойланбайды,\Nсөйлемейді.
+Dialogue: 1,0:00:09.75,0:00:11.23,Sub,,0,0,0,,Тек қиратады.
+Dialogue: 1,0:00:11.27,0:00:13.31,Sub,,0,0,0,,Бір қолымен танкті\Nлақтырады.
+Dialogue: 1,0:00:13.35,0:00:16.67,Sub,,0,0,0,,Оның терісін оқ та,\Nракета да тесе алмайды.
+Dialogue: 1,0:00:16.71,0:00:19.56,Sub,,0,0,0,,Енді бәрінің жалғыз\Nүміті — сен.
+Dialogue: 1,0:00:20.03,0:00:21.95,Sub,,0,0,0,,Шайқас күні бойы\Nсозылады.
+Dialogue: 1,0:00:21.99,0:00:25.27,Sub,,0,0,0,,Костюмің жыртылады,\Nплащың қиқым-қиқым.
+Dialogue: 1,0:00:25.31,0:00:27.78,Sub,,0,0,0,,Екеуің де соңғы\Nкүштеріңді\Nжинайсыңдар...
+Dialogue: 1,0:00:27.82,0:00:30.11,Sub,,0,0,0,,...және бір мезгілде\Nсоғасыңдар.
+Dialogue: 1,0:00:30.15,0:00:31.32,Sub,,0,0,0,,Қиямет құлайды.
+Dialogue: 1,0:00:31.55,0:00:32.79,Sub,,0,0,0,,Сен де құлайсың.
+Dialogue: 1,0:00:32.83,0:00:35.43,Sub,,0,0,0,,Лоис жүгіріп келіп, сені\Nқұшақтайды.
+Dialogue: 1,0:00:35.47,0:00:36.19,Sub,,0,0,0,,«Жоқ...
+Dialogue: 1,0:00:36.23,0:00:37.43,Sub,,0,0,0,,жоқ, тұршы!»
+Dialogue: 1,0:00:37.47,0:00:39.51,Sub,,0,0,0,,Сол күні Супермен...
+Dialogue: 1,0:00:39.55,0:00:40.45,Sub,,0,0,0,,өледі.
