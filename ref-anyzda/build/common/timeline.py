@@ -6,14 +6,16 @@ D = os.path.abspath(sys.argv[1])
 shots = json.load(open(f'{D}/shots.json')); secs = json.load(open(f'{D}/sections.json'))
 EP = json.load(open(f'{D}/ep.json')) if os.path.exists(f'{D}/ep.json') else {}
 SR = 48000
-GAPD = EP.get('gap_default', 0.45); GAP = {int(k): v for k, v in EP.get('gap', {}).items()}
+GAPD = EP.get('gap_default', 0.45); GAP = {}
 for i, s in enumerate(secs):
     if s.get('gap') is not None: GAP[i] = s['gap']
+GAP.update({int(k): v for k, v in EP.get('gap', {}).items()})
 LEAD = EP.get('lead', 0.35); TAIL = EP.get('tail', 4.5)
 OVR = {int(k): v for k, v in EP.get('ovr', {}).items()}
-FLAGS = {'shake', 'flash', 'night', 'bandage', 'dirty', 'couch', 'throw', 'crack', 'rocket'}
+FLAGS = {'shake', 'flash', 'night', 'bandage', 'dirty', 'couch', 'throw', 'crack', 'rocket'} | set(EP.get('flags', []))
 UI_SCENES = {'title', 'black', 'num', 'phone', 'laptop', 'chart', 'news', 'notice', 'timer', 'endcard', 'rocket', 'space',
-             'globe', 'retro', 'icons', 'car', 'date', 'count', 'house', 'grid', 'hero'}
+             'globe', 'retro', 'icons', 'car', 'date', 'count', 'house', 'grid', 'hero'} | set(EP.get('ui_scenes', []))
+CHARS = EP.get('chars', 'hgndaezstkbrv')
 
 def load(i):
     p = f'{D}/voice/sec_{i:02d}.mp3'
@@ -29,7 +31,7 @@ def parse(tag):
         if tk.startswith('!'): d['pop'] = tk[1:]
         elif tk.startswith('~'): d['sfx'].append(tk[1:])
         elif tk in FLAGS: d['flags'].append(tk)
-        elif re.fullmatch(r'[hgndaezstkbrv](:\w+)?(/\w+)?(@\w+)?', tk):
+        elif re.fullmatch(r'[' + CHARS + r'](:\w+)?(/\w+)?(@\w+)?', tk):
             m = re.fullmatch(r'([a-z])(?::(\w+))?(?:/(\w+))?(?:@(\w+))?', tk)
             d['chars'].append([m.group(1), m.group(2) or 'neutral', m.group(3) or '', m.group(4) or ''])
         else: d['args'].append(tk)
@@ -63,7 +65,7 @@ for i, sec in enumerate(secs):
     for q in range(1, len(starts)): starts[q] = max(starts[q], starts[q - 1] + 0.5)
     for q, j in enumerate(idxs):
         d = parse(shots[j]['tag']); t0 = round(t + starts[q] - (0.08 if q else 0.12), 3)
-        d.update(i=j, sec=i, text=shots[j]['text'], t0=t0)
+        d.update(i=j, sec=i, text=shots[j]['text'], t0=t0, badge=sec.get('badge'))
         d['w'] = [[round(t + at(kk) - t0, 3), toks[kk]] for kk in wk[q]]
         d['vend'] = round(t + (tmap[wk[q][-1]][1] if wk[q][-1] in tmap else at(wk[q][-1]) + 0.3) - t0, 3)
         out.append(d)
@@ -78,6 +80,17 @@ for k, d in enumerate(out):
     d['run0'] = out[k - 1]['run0'] if same else d['t0']; d['runIdx'] = out[k - 1]['runIdx'] + 1 if same else 0
     d['prevLoc'] = prev
     if d['scene'] not in UI_SCENES: prev = d['scene']
+# фон для крупных планов: ближайшая локация в той же секции (сначала назад, потом вперёд)
+SKIPLOC = UI_SCENES | {'hero'}
+for k, d in enumerate(out):
+    if d['scene'] != 'hero': continue
+    loc = None
+    for rng in (range(k - 1, -1, -1), range(k + 1, len(out))):
+        for j in rng:
+            if out[j]['sec'] != d['sec']: break
+            if out[j]['scene'] not in SKIPLOC: loc = out[j]['scene']; break
+        if loc: break
+    d['bgLoc'] = loc
 tl = dict(duration=duration, shots=out, sections=secinfo, cfg=EP.get('cfg', {}))
 json.dump(tl, open(f'{D}/out/timeline.json', 'w'), ensure_ascii=False, indent=0)
 open(f'{D}/out/tl.js', 'w').write('window.TL=' + json.dumps(tl, ensure_ascii=False) + ';\n')
