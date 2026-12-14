@@ -701,7 +701,7 @@ def bone():
 
 def engine(d, rev=True):
     L = int(d * SR); t = tt(L); u = np.linspace(0, 1, L)
-    rpm = 38 + (40 * (np.sin(np.pi * np.minimum(1, u * 1.6)) if rev else 0.3))
+    rpm = 38 + 40 * (np.sin(np.pi * np.minimum(1, u * 1.6)) if rev else 0.3 * np.ones(L))
     ph = np.cumsum(rpm) / SR
     x = lpf((saw(1, ph) + 0.6 * saw(1, ph * 2.01) + 0.3 * sq(1, ph * 0.5)).astype(f32), 900) * 0.8
     x += sweep_noise(600 + 2500 * u) * 0.35 + lpf(noise(L), 160) * 1.2
@@ -934,7 +934,7 @@ for sh_ in shots:
     if loc == 'klab' and not hero: sfx_at(blips(d, 2.5) + lpf(noise(int(d * SR)), 110), t0 - 0.2, -29)
     if loc == 'kcouncil' and not hero and d > 1.8: sfx_at(murmur(d, 16, (100, 180)), t0, -28)
     if loc == 'school' and not hero and d > 1.8: sfx_at(murmur(d, 22, (160, 300)), t0, -27)
-    if loc == 'newsroom' and not night and not hero: sfx_at(typing(d) + murmur(d, 12, (110, 220)) * 0.5, t0, -27)
+    if loc == 'newsroom' and not night and not hero and d > 1.8: sfx_at(typing(d) + murmur(d, 12, (110, 220)) * 0.5, t0, -27)
     if loc == 'ruins': sfx_at(crackle(d) + wind(d) * 0.5, t0 - 0.2, -24 + g)
     if loc == 'bridge' and not hero: sfx_at(lpf(noise(int(d * SR)), 700) * (0.6 + 0.4 * np.abs(lpf(noise(int(d * SR)), 3)) * 15), t0 - 0.2, -28)
     if loc in ('space', 'pod') or 'space' in fl: sfx_at(lpf(noise(int(d * SR)), 90) * adsr(int(d * SR), 0.4, 0.4), t0 - 0.2, -30)
