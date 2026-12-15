@@ -10,3 +10,4 @@ build/*/out/thumb/
 build/*/voice/status_*.json
 build/*/voice/old_*/
 build/*/out/*.npz
+build/*/out/sheets/
