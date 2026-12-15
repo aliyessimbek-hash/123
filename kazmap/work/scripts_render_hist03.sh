@@ -1,0 +1,7 @@
+#!/bin/bash
+# Render KazMap №3 sections from the prebuilt bundle: ./scripts_render_hist03.sh 01 02 05 ...
+cd "$(dirname "$0")"; mkdir -p out/hist03
+B=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell
+for n in "$@"; do
+  npx remotion render out/bundle Hist3S$n out/hist03/Hist3S$n.mp4 --browser-executable=$B --concurrency=${CONC:-4} --crf=17 --muted --log=error && echo "OK $n $(date +%T)" || echo "FAIL $n"
+done

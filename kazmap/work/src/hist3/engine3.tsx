@@ -220,7 +220,7 @@ export const Section: React.FC<{ spec: Spec; prev?: Spec }> = ({ spec, prev }) =
         const busy = top.filter((e) => "ll" in e && e.k !== "title" && K(e) > 0).map((e) => at(...((e as any).ll as LL)));
         const pts = r.at.map((ll) => at(...ll)).filter(([x, y]) => x > 220 && x < W - 220 && y > 110 && y < H - 150)
           .filter(([x, y]) => !busy.some(([bx, by]) => Math.abs(bx - x) < 230 && Math.abs(by - y) < 55))
-          .filter(([x, y]) => !(top.some((e) => e.k === "big" && K(e) > 0) && Math.abs(x - W / 2) < 560 && Math.abs(y - H / 2) < 190));
+          .filter(([x, y]) => !top.some((e) => e.k === "big" && K(e) > 0 && Math.abs(x - W / 2) < 600 && Math.abs(y - (H / 2 + (e.y ?? 0))) < 200));
         if (!pts.length) return null;
         const [x, y] = pts.sort((a, b) => Math.hypot(a[0] - W / 2, a[1] - H / 2) - Math.hypot(b[0] - W / 2, b[1] - H / 2))[0];
         const clash = top.some((e) => e.k === "title" && K(e) > 0 && (e.text === r.text || (() => { const [tx, ty] = at(...e.ll); return Math.abs(tx - x) < 420 && Math.abs(ty - y) < 120; })()));

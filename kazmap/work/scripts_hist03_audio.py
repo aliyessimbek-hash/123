@@ -148,7 +148,13 @@ MINOR = [[50, 57, 62, 65], [46, 53, 58, 62], [53, 57, 60, 65], [48, 55, 60, 64]]
 DARK = [[50, 57, 62, 65], [51, 58, 63, 67], [50, 57, 62, 65], [46, 53, 58, 62]]    # i bII i VI (phrygian)
 WARM = [[53, 60, 65, 69], [48, 55, 60, 64], [50, 57, 62, 65], [46, 53, 58, 62]]    # F C Dm Bb
 # per-section mood: chords, pad gain, drone, cello intensity, war drums, harp, pluck (dombra: Kazakh parts), choir
-MOOD = {0: (DARK, 1.0, 1, 0.9, 1, 0, 0, 1)}
+MOOD = {0: (DARK, 1.0, 1, 0.9, 1, 0, 0, 1), 2: (MINOR, 1.0, 1, 0.5, 0, 0, 0, 0), 3: (DARK, 1.0, 1, 0.8, 0, 0, 0, 0),
+        4: (DARK, 1.0, 1, 0.9, 1, 0, 0, 0), 5: (DARK, 1.0, 1, 0.9, 1, 0, 0, 0), 7: (MINOR, 1.0, 1, 0.6, 0, 0, 1, 0),
+        8: (DARK, 0.9, 1, 0.5, 0, 0, 1, 1), 9: (DARK, 1.0, 1, 0.8, 1, 0, 1, 0), 10: (WARM, 1.0, 1, 0.8, 0, 0, 0, 0),
+        11: (MINOR, 1.0, 1, 0.6, 0, 0, 1, 0), 12: (DARK, 1.0, 1, 0.8, 1, 0, 0, 0), 13: (DARK, 1.0, 1, 0.9, 1, 0, 0, 0),
+        14: (WARM, 1.0, 1, 0.9, 1, 0, 0, 0), 15: (DARK, 1.0, 1, 0.9, 1, 0, 1, 0), 16: (MINOR, 1.0, 1, 0.8, 0, 0, 0, 0),
+        17: (WARM, 1.0, 1, 0.9, 0, 0, 0, 0), 18: (MINOR, 0.9, 1, 0.5, 0, 0, 1, 1), 19: (WARM, 1.0, 1, 0.9, 1, 0, 0, 1),
+        20: (WARM, 0.9, 1, 0.5, 0, 0, 1, 1), 21: (WARM, 0.9, 1, 0.4, 0, 0, 1, 0)}
 DEFAULT = (MINOR, 1.0, 1, 0.7, 0, 0, 0, 0)
 SECS = {s["sec"]: s for s in W["secs"]}
 EVS = {s["sec"]: s for s in EV}
@@ -271,6 +277,12 @@ for s in EV:
             add(sfx, soft_whoosh(min(2.4, e["d"])), a, 0.4)
         elif kind == "icon" and e.get("g") == "cross":
             add(sfx, thump(), a, 0.25)
+        elif kind == "icon" and e.get("g") == "cannon":
+            add(sfx, boom(1.0), a + 0.1, 0.5); add(sfx, boom(1.3), a + 1.3, 0.35)
+        elif kind == "icon" and e.get("g") == "battle":
+            add(sfx, boom(1.4), a + 0.2, 0.3)
+        elif kind == "icon" and e.get("g") == "plane":
+            add(sfx, soft_whoosh(1.6), a, 0.35)
         elif kind == "icon" and e.get("g") == "flag":
             add(sfx, flag_flap(), a, 0.4)
         elif kind == "front" and (e.get("d") or 0) >= 1.5:

@@ -127,7 +127,8 @@ export const DatePill: React.FC<{ t: number; steps: [number, string][]; o?: numb
     <div style={{ position: "absolute", left: 0, right: 0, top: 975, display: "flex", justifyContent: "center", opacity: o }}>
       <div style={{ position: "relative", background: C2.pill, borderRadius: 30, padding: "0 26px", height: 50, overflow: "hidden", boxShadow: "0 4px 14px rgba(0,0,0,0.45)",
         fontFamily: FONT, fontWeight: 800, fontSize: 34, color: C2.gold, lineHeight: "50px", minWidth: 120, textAlign: "center", border: "1px solid rgba(242,194,48,0.25)" }}>
-        <div style={{ transform: `translateY(${-50 * k}px)`, opacity: 1 - k, whiteSpace: "nowrap" }}>{prev}</div>
+        <div style={{ visibility: "hidden", whiteSpace: "nowrap", height: 50 }}>{(k < 1 && prev.length > cur.length) ? prev : cur}</div>
+        <div style={{ position: "absolute", left: 0, right: 0, top: 0, transform: `translateY(${-50 * k}px)`, opacity: 1 - k, whiteSpace: "nowrap" }}>{prev}</div>
         <div style={{ position: "absolute", left: 0, right: 0, top: 0, transform: `translateY(${50 * (1 - k)}px)`, opacity: k, whiteSpace: "nowrap" }}>{cur}</div>
       </div>
     </div>
@@ -173,26 +174,20 @@ export const PortraitCard: React.FC<{ t: number; at: number; out: number; pic: P
   const kout = interpolate(t, [out, out + 0.45], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   if (kin <= 0 || kout >= 1) return null;
   const life = Math.max(0, t - at);
-  const W0 = 470, H0 = 620;
-  if (!pic.src) return ( // no public-domain portrait available: name card only
-    <div style={{ position: "absolute", [side === "l" ? "left" : "right"]: 64, top: 150, width: W0, opacity: kin * (1 - kout), borderRadius: 14, padding: "26px 26px 24px",
-      background: "linear-gradient(160deg, rgba(36,30,24,0.94), rgba(14,12,10,0.94))", border: "2px solid rgba(255,255,255,0.85)", boxShadow: "0 14px 36px rgba(0,0,0,0.6)",
-      transform: `translateX(${(side === "l" ? -1 : 1) * (1 - kin) * 70}px)` }}>
-      <div style={{ fontFamily: FONT, fontWeight: 900, fontStyle: "italic", fontSize: 38, color: "#fff", lineHeight: 1.05 }}>{name}</div>
-      {years && <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 25, color: C2.gold, marginTop: 8 }}>{years}</div>}
-      {sub && <div style={{ fontFamily: FONT, fontWeight: 700, fontStyle: "italic", fontSize: 22, color: "#EFE6D2", marginTop: 8, lineHeight: 1.2 }}>{sub}</div>}
-    </div>
-  );
+  const W0 = 300, PH = 350; // compact card: small photo + name strip (user: «кішігірім корінетіндей»)
+  const pos = { position: "absolute" as const, [side === "l" ? "left" : "right"]: 70, top: 110, width: W0, opacity: kin * (1 - kout), borderRadius: 12, overflow: "hidden",
+    transform: `translateX(${(side === "l" ? -1 : 1) * (1 - kin) * 60}px) scale(${1 - 0.06 * kout})`, boxShadow: "0 12px 30px rgba(0,0,0,0.6)", border: "2px solid rgba(255,255,255,0.9)",
+    background: "linear-gradient(160deg, rgba(36,30,24,0.96), rgba(14,12,10,0.96))" };
   return (
-    <div style={{ position: "absolute", [side === "l" ? "left" : "right"]: 64, top: 150, width: W0, height: H0, opacity: kin * (1 - kout), borderRadius: 14, overflow: "hidden",
-      transform: `translateX(${(side === "l" ? -1 : 1) * (1 - kin) * 70}px) scale(${1 - 0.08 * kout})`, boxShadow: "0 14px 36px rgba(0,0,0,0.6)", border: "2px solid rgba(255,255,255,0.85)" }}>
-      <div style={{ position: "absolute", inset: 0, backgroundImage: `url(${img(pic)})`, backgroundSize: `${(pic.z ?? 1) * 100}% auto`, backgroundColor: "#1a1612",
-        backgroundPosition: `${(pic.fx ?? 0.5) * 100}% ${(pic.fy ?? 0.2) * 100}%`, transform: `scale(${1.04 + life * 0.008})`, transformOrigin: "50% 30%" }} />
-      <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 210, background: "linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,0.85))" }} />
-      <div style={{ position: "absolute", left: 22, right: 18, bottom: 18 }}>
-        <div style={{ fontFamily: FONT, fontWeight: 900, fontStyle: "italic", fontSize: 36, color: "#fff", lineHeight: 1.05, textShadow: "0 2px 8px rgba(0,0,0,0.6)" }}>{name}</div>
-        {years && <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 24, color: C2.gold, marginTop: 6 }}>{years}</div>}
-        {sub && <div style={{ fontFamily: FONT, fontWeight: 700, fontStyle: "italic", fontSize: 21, color: "#EFE6D2", marginTop: 6, lineHeight: 1.2 }}>{sub}</div>}
+    <div style={pos}>
+      {pic.src && <div style={{ position: "relative", width: W0, height: PH, overflow: "hidden" }}>
+        <div style={{ position: "absolute", inset: 0, backgroundImage: `url(${img(pic)})`, backgroundSize: `${(pic.z ?? 1) * 100}% auto`, backgroundColor: "#1a1612", backgroundRepeat: "no-repeat",
+          backgroundPosition: `${(pic.fx ?? 0.5) * 100}% ${(pic.fy ?? 0.2) * 100}%`, transform: `scale(${1.03 + life * 0.006})`, transformOrigin: "50% 30%", filter: "contrast(1.04)" }} />
+      </div>}
+      <div style={{ padding: "12px 16px 14px", borderTop: pic.src ? `4px solid ${C2.gold}` : undefined }}>
+        <div style={{ fontFamily: FONT, fontWeight: 900, fontStyle: "italic", fontSize: 29, color: "#fff", lineHeight: 1.05 }}>{name}</div>
+        {years && <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 21, color: C2.gold, marginTop: 5 }}>{years}</div>}
+        {sub && <div style={{ fontFamily: FONT, fontWeight: 700, fontStyle: "italic", fontSize: 18, color: "#EFE6D2", marginTop: 5, lineHeight: 1.2 }}>{sub}</div>}
       </div>
     </div>
   );

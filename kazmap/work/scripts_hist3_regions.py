@@ -63,10 +63,25 @@ F42 = [(30.0, 69.5), (32.0, 66.5), (33.5, 63.0), (35.0, 62.0), (33.0, 60.9), (31
        (44.6, 46.4), (45.2, 45.0), (44.8, 43.7), (43.6, 43.4), (42.6, 43.2), (41.0, 43.4), (39.2, 44.1), (37.8, 44.6), (36.5, 44.0)]
 OCC_D41 = U41.intersection(west_of(F41))
 OCC_N42 = U41.intersection(west_of(F42))
+F43 = [(30.0, 69.5), (32.0, 66.5), (33.5, 63.0), (35.0, 62.0), (33.0, 60.9), (31.0, 60.2), (30.9, 59.85), (31.6, 59.95), (32.3, 59.4),
+       (32.2, 58.4), (31.3, 57.5), (30.2, 56.4), (30.6, 55.6), (31.0, 54.7), (31.2, 53.8), (30.6, 52.6), (30.0, 51.6), (29.2, 50.9),
+       (28.8, 50.3), (29.6, 49.9), (31.2, 49.4), (32.2, 48.6), (33.6, 47.8), (34.6, 47.5), (33.6, 46.9), (32.6, 46.6)]
+F44 = [(28.2, 59.4), (27.4, 58.6), (27.0, 57.6), (25.8, 56.9), (24.2, 56.6), (23.3, 55.9), (22.9, 55.2), (22.7, 54.4), (22.1, 53.4),
+       (21.2, 52.3), (21.4, 51.6), (21.7, 50.7), (22.3, 49.8), (23.5, 48.6), (25.5, 47.9), (27.0, 47.3), (28.2, 47.0), (29.7, 46.4)]
+FK43 = [(30.0, 69.5), (32.0, 66.5), (33.5, 63.0), (35.0, 62.0), (33.0, 60.9), (31.0, 60.2), (30.9, 59.85), (31.6, 59.95), (32.3, 59.4), (32.2, 58.4),
+        (31.3, 57.5), (30.6, 56.4), (31.6, 55.8), (33.0, 55.0), (34.3, 54.4), (35.6, 54.1), (36.9, 53.6), (37.1, 52.9), (36.7, 52.4), (35.6, 52.3),
+        (34.9, 51.9), (34.6, 51.3), (35.1, 50.9), (36.1, 50.7), (36.7, 50.5), (37.3, 50.1), (37.8, 49.3), (38.5, 48.3), (39.0, 47.6), (38.9, 47.1), (38.2, 47.0)]
+OCC_K43 = U41.intersection(west_of(FK43))
+OCC_43 = U41.intersection(west_of(F43))
+OCC_44 = U41.intersection(west_of(F44))
+PL38 = hb(1938, "Poland")
 KZ = ADM["Kazakhstan"]
 R = {
     "ussr41": U41, "de41": DE41, "ax41": AX41, "occ41": OCC41, "occ_d41": OCC_D41, "occ_n42": OCC_N42,
-    "kz": KZ, "ussr45": U45, "uk": hb(1938, "United Kingdom"),
+    "kz": KZ, "occ_43": OCC_43, "occ_k43": OCC_K43, "occ_44": OCC_44,
+    "ussr38": hb(1938, "USSR"), "de39": unary_union([hb(1938, "Germany"), CZ.difference(SLOVAKIA)]),
+    "pl_w": PL38.intersection(LINE39), "pl_e": PL38.difference(LINE39), "bess": BESSARABIA,
+    "baltic": unary_union([hb(1938, n) for n in ["Estonia", "Latvia", "Lithuania"]]), "fr": hb(1938, "France"), "ussr45": U45, "uk": hb(1938, "United Kingdom"),
     "de45": unary_union([hb(1945, n) for n in ["Germany (France)", "Germany (Soviet)", "Germany (UK)", "Germany (USA)"]]),
 }
 
@@ -89,5 +104,5 @@ for k, v in out.items(): print(k, len(v))
 os.makedirs(f"{HERE}/src/hist3/data", exist_ok=True)
 json.dump(out, open(f"{HERE}/src/hist3/data/regions.json", "w"), separators=(",", ":"))
 # front lines as polylines for the engine (lon/lat)
-json.dump({"f41": F41, "f42": F42}, open(f"{HERE}/src/hist3/data/fronts.json", "w"))
+json.dump({"f41": F41, "f42": F42, "f43": F43, "f44": F44}, open(f"{HERE}/src/hist3/data/fronts.json", "w"))
 print("total KB", sum(len(v) for v in out.values()) // 1024)

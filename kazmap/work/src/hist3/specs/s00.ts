@@ -1,6 +1,7 @@
 import { C2 } from "../kit3";
 import { cues, Spec } from "../engine3";
 import FR from "../data/fronts.json";
+import { PIC } from "./common";
 
 // 0. Ілмек — 22.06.1941: three arrows; the summer everyone expected a quick collapse; 1945 Berlin; Qoshqarbayev; «why?»
 export const s00 = (): Spec => {
@@ -38,7 +39,7 @@ export const s00 = (): Spec => {
       { k: "plate", ll: RX, text: "РЕЙХСТАГ", side: "r", a: q("Рейхстагқа") + 0.5, b: q("Сонша") },
       { k: "icon", ll: [13.376, 52.6], g: "flag", color: C2.su, size: 70, bob: true, disc: false, a: q("ту"), b: q("Сонша") },
       { k: "chip", ll: RX, text: "30 СӘУІР 1945", dy: 90, bg: C2.gold, size: 30, a: q("тіккендердің") + 0.2, b: q("Сонша") },
-      { k: "card", pic: { src: "koshkarbayev" }, name: "Рақымжан Қошқарбаев", years: "1924 — 1988", sub: "Қазақстанның Халық Қаһарманы", side: "l", a: q("қазақ жігіті"), b: q("Сонша") + 0.2 },
+      { k: "card", pic: PIC.koshkarbayev, name: "Рақымжан Қошқарбаев", years: "1924 — 1988", sub: "Қазақстанның Халық Қаһарманы", side: "l", a: q("қазақ жігіті"), b: q("Сонша") + 0.2 },
       { k: "reg", id: "ussr41", color: C2.su, a: q("Сонша") + 0.2 },
       { k: "reg", id: "occ_d41", color: C2.de, a: q("Сонша") + 0.3, op: 0.9 },
       { k: "front", pts: F41, a: q("Сонша") + 0.4, d: 1.2 },
