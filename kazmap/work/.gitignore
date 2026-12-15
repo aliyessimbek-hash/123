@@ -1,0 +1,10 @@
+node_modules/
+data_hist/tiles*/
+data_hist/ne/
+data_hist/hb/
+data_hist/fonts/
+public/hist3/t/
+public/hist3/*.mp3
+public/hist3/*.wav
+public/fonts/
+out/
