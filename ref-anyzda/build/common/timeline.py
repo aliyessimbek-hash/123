@@ -37,6 +37,10 @@ def parse(tag):
         else: d['args'].append(tk)
     return d
 
+SAY = EP.get('say', {})
+def say_tok(tk):
+    m = re.fullmatch(r'([«"(]*)(.*?)([»"),.:;!?…]*)', tk.replace('*', ''))
+    return m.group(1) + SAY.get(m.group(2), m.group(2)) + m.group(3)
 nz = lambda w: re.sub(r'[^\w]', '', w.lower())
 out = []; secinfo = []; t = LEAD
 for i, sec in enumerate(secs):
@@ -45,10 +49,15 @@ for i, sec in enumerate(secs):
     words = [q for q in w if not re.fullmatch(r'\[.*\]', q['text'])]
     toks = sec['text'].split(); idxs = sec['shots']
     # выравнивание токенов сценария на слова ElevenLabs (difflib, на случай расхождений)
-    A = [nz(q) for q in toks]; B = [nz(q['text']) for q in words]
+    A = []; AO = []
+    for kk, q in enumerate(toks):
+        for sp in say_tok(q).split(): A.append(nz(sp)); AO.append(kk)
+    B = [nz(q['text']) for q in words]
     tmap = {}
     for blk in difflib.SequenceMatcher(None, A, B, autojunk=False).get_matching_blocks():
-        for q in range(blk.size): tmap[blk.a + q] = (words[blk.b + q]['start'], words[blk.b + q]['end'])
+        for q in range(blk.size):
+            o = AO[blk.a + q]; ws, we = words[blk.b + q]['start'], words[blk.b + q]['end']
+            tmap[o] = (min(ws, tmap[o][0]), max(we, tmap[o][1])) if o in tmap else (ws, we)
     keys = sorted(tmap)
     def at(k):
         if k in tmap: return tmap[k][0]
@@ -59,7 +68,7 @@ for i, sec in enumerate(secs):
     starts = []; k = 0; wk = []
     for j in idxs:
         n = len(shots[j]['text'].split()); starts.append(at(k)); wk.append(list(range(k, k + n))); k += n
-    mode = f'words {len(tmap)}/{len(A)}'
+    mode = f'words {len(tmap)}/{len(toks)}'
     if i in OVR: starts = list(OVR[i]); mode = 'ovr'
     starts[0] = 0
     for q in range(1, len(starts)): starts[q] = max(starts[q], starts[q - 1] + 0.5)
