@@ -1,0 +1,34 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter Display Black,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,7,3,8,60,60,1330,1
+Style: Top,Inter Display Black,88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,9,4,8,40,40,250,1
+Style: Top2,Inter Display Black,124,&H004AFF7C,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,11,5,8,40,40,360,1
+Style: Cta,Inter Display Black,46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,5,2,8,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:35.67,Top,,0,0,0,,ХАЛК
+Dialogue: 0,0:00:00.00,0:00:35.67,Top2,,0,0,0,,{\fad(0,0)}VS АРМИЯ
+Dialogue: 0,0:00:00.00,0:00:35.67,Cta,,0,0,0,,ТОЛЫҚ ВИДЕО — АРНАДА
+Dialogue: 1,0:00:00.12,0:00:01.92,Sub,,0,0,0,,Бұл жолы терің сұр емес.
+Dialogue: 1,0:00:01.95,0:00:02.95,Sub,,0,0,0,,Жасыл.
+Dialogue: 1,0:00:03.00,0:00:04.12,Sub,,0,0,0,,Танктер атады.
+Dialogue: 1,0:00:04.36,0:00:06.71,Sub,,0,0,0,,Снаряд кеудеңнен\Nсерпіліп кетеді.
+Dialogue: 1,0:00:06.75,0:00:09.14,Sub,,0,0,0,,Сен танкті ойыншық\Nсияқты көтересің.
+Dialogue: 1,0:00:09.18,0:00:11.00,Sub,,0,0,0,,Тікұшақтан ракета ұшады.
+Dialogue: 1,0:00:11.04,0:00:13.04,Sub,,0,0,0,,Сен оны ауада ұстап\Nаласың.
+Dialogue: 1,0:00:13.07,0:00:16.07,Sub,,0,0,0,,Және тікұшақтардың\Nарасынан кері\Nлақтырасың.
+Dialogue: 1,0:00:16.12,0:00:18.48,Sub,,0,0,0,,Сен бір секіріп, бұлтқа\Nжетесің.
+Dialogue: 1,0:00:18.51,0:00:21.44,Sub,,0,0,0,,Жерге түскенде, бүкіл\Nканьон дірілдейді.
+Dialogue: 1,0:00:21.48,0:00:24.48,Sub,,0,0,0,,Сен айқайлайсың: «Халкты\Nтыныш қалдыр!»
+Dialogue: 1,0:00:24.51,0:00:27.22,Sub,,0,0,0,,Генерал Росс дүрбімен\Nқарап тұр:
+Dialogue: 1,0:00:27.26,0:00:28.88,Sub,,0,0,0,,«Бұл мүмкін емес...»
+Dialogue: 1,0:00:28.92,0:00:31.60,Sub,,0,0,0,,Бірақ бір қызығы бар:\NХалк ешкімді
+Dialogue: 1,0:00:31.63,0:00:32.60,Sub,,0,0,0,,өлтірмейді.
+Dialogue: 1,0:00:32.63,0:00:34.52,Sub,,0,0,0,,Ол тек өзін қорғайды.

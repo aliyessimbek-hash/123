@@ -1,0 +1,176 @@
+ok 689.16s, limiter active 24.1% of time
+  0 title    V -23.5 M -32.6 S -30.3  
+  1 hero     V -22.2 M -36.7 S -31.6  
+  2 morph    V -22.6 M -37.4 S -28.6  
+  3 morph    V -20.2 M -36.3 S -27.6  roar
+  4 tank     V -19.6 M -32.3 S -30.5  boom
+  5 jump     V -18.3 M -32.8 S -31.3  whoosh
+  6 smash    V -19.3 M -33.4 S -28.8  smash
+  7 heli     V -19.2 M -33.2 S -33.4  
+  8 hero     V -23.1 M -34.0 S -54.2  
+  9 hero     V -26.4 M -32.8 S -47.9  
+ 10 hero     V -19.1 M -35.2 S -46.8  
+ 11 hero     V -25.3 M -38.3 S -48.5  
+ 12 black    V -22.7 M -45.7 S -51.2  
+ 13 black    V -25.0 M -46.0 S -51.3  
+ 14 hero     V -20.9 M -40.8 S -35.6  
+ 15 hero     V -22.7 M -35.6 S -37.6  
+ 16 home     V -21.8 M -35.6 S -27.8  
+ 17 home     V -25.3 M -39.0 S -43.8  
+ 18 home     V -22.2 M -35.3 S -40.9  
+ 19 hero     V -19.6 M -35.4 S -35.1  
+ 20 home     V -23.3 M -38.9 S -57.6  
+ 21 home     V -22.3 M -39.7 S -59.8  
+ 22 hero     V -19.3 M -40.1 S -64.8  
+ 23 hero     V -22.2 M -38.6 S -62.7  
+ 24 school   V -22.6 M -38.9 S -52.3  
+ 25 school   V -25.0 M -35.3 S -47.3  
+ 26 school   V -22.7 M -37.5 S -39.9  
+ 27 hero     V -24.7 M -33.8 S -30.4  
+ 28 hero     V -23.7 M -38.1 S -49.7  
+ 29 school   V -22.7 M -39.8 S -52.8  
+ 30 school   V -22.4 M -40.9 S -29.2  boom
+ 31 hero     V -24.6 M -38.6 S -43.5  
+ 32 hero     V -25.6 M -34.4 S -28.4  
+ 33 lab      V -23.2 M -38.1 S -44.6  
+ 34 lab      V -23.0 M -41.0 S -53.0  
+ 35 base     V -22.9 M -36.9 S -52.8  
+ 36 base     V -22.9 M -35.2 S -53.2  
+ 37 lab      V -22.5 M -37.1 S -53.2  
+ 38 lab      V -25.5 M -36.6 S -52.6  
+ 39 hero     V -24.4 M -36.9 S -55.0  
+ 40 bunker   V -22.5 M -36.5 S -53.7  
+ 41 count    V -21.6 M -34.8 S -42.1  tick
+ 42 hero     V -21.3 M -37.3 S -57.4  
+ 43 desert   V -18.0 M -35.3 S -38.0  
+ 44 bunker   V -17.7 M -36.8 S -52.0  
+ 45 desert   V -19.9 M -38.5 S -39.5  
+ 46 desert   V -18.1 M -36.9 S -37.7  
+ 47 gamma    V -22.4 M -50.7 S -25.9  boom
+ 48 gamma    V -26.4 M -33.4 S -29.1  
+ 49 hosp     V -21.7 M -36.5 S -45.0  
+ 50 hosp     V -24.0 M -37.4 S -61.1  
+ 51 hosp     V -23.9 M -37.2 S -58.7  
+ 52 hosp     V -23.1 M -38.9 S -61.2  
+ 53 hero     V -25.6 M -38.0 S -62.7  
+ 54 hero     V -32.0 M -34.9 S -27.5  
+ 55 lab      V -20.8 M -40.9 S -43.2  
+ 56 hero     V -23.9 M -36.6 S -31.4  
+ 57 morph    V -19.0 M -35.3 S -27.8  roar
+ 58 hero     V -19.2 M -36.5 S -44.8  
+ 59 lab      V -17.5 M -34.2 S -31.7  smash
+ 60 base     V -17.6 M -32.9 S -38.6  
+ 61 desert   V -18.5 M -33.1 S -34.4  
+ 62 hero     V -23.9 M -37.6 S -47.9  
+ 63 desert   V -24.5 M -37.3 S -45.0  
+ 64 hero     V -26.0 M -36.6 S -49.1  
+ 65 desert   V -23.9 M -38.6 S -46.3  
+ 66 hero     V -23.8 M -38.5 S -49.9  
+ 67 hero     V -25.1 M -39.4 S -48.6  
+ 68 lab      V -22.1 M -37.4 S -53.1  
+ 69 cell     V -22.3 M -39.6 S -49.5  
+ 70 cell     V -24.4 M -38.3 S -50.9  
+ 71 cell     V -22.3 M -35.1 S -31.8  smash
+ 72 cell     V -25.5 M -37.8 S -29.6  
+ 73 monitor  V -22.2 M -35.0 S -41.5  
+ 74 hero     V -17.1 M -37.0 S -55.0  
+ 75 base     V -24.6 M -36.2 S -47.9  
+ 76 hero     V -24.8 M -35.5 S -30.5  
+ 77 base     V -17.7 M -38.4 S -42.8  
+ 78 morph    V -33.1 M -30.3 S -24.6  roar
+ 79 canyon   V -21.8 M -31.7 S -32.6  
+ 80 tank     V -21.6 M -31.7 S -30.8  boom
+ 81 tank     V -21.4 M -33.3 S -34.5  
+ 82 heli     V -21.1 M -33.7 S -32.1  whoosh
+ 83 heli     V -21.6 M -31.4 S -32.7  
+ 84 jump     V -17.5 M -32.9 S -31.0  whoosh
+ 85 smash    V -20.2 M -33.9 S -29.5  smash
+ 86 hero     V -16.0 M -34.0 S -41.1  
+ 87 hero     V -23.1 M -29.5 S -48.7  
+ 88 canyon   V -23.9 M -38.0 S -39.0  
+ 89 canyon   V -23.5 M -38.2 S -46.3  
+ 90 canyon   V -20.1 M -40.4 S -47.0  
+ 91 hero     V -16.4 M -39.1 S -49.7  
+ 92 hero     V -21.8 M -39.6 S -50.3  
+ 93 morph    V -25.8 M -36.5 S -29.2  
+ 94 road     V -22.6 M -37.0 S -38.9  
+ 95 poster   V -21.4 M -36.9 S -37.0  
+ 96 road     V -22.5 M -40.2 S -42.4  
+ 97 map      V -22.8 M -39.8 S -41.9  
+ 98 road     V -22.9 M -32.2 S -33.1  
+ 99 road     V -26.6 M -31.3 S -36.5  
+100 hero     V -27.7 M -35.1 S -49.1  
+101 diner    V -27.5 M -37.3 S -51.3  
+102 diner    V -19.6 M -36.5 S -41.0  
+103 hero     V -24.4 M -36.7 S -31.0  
+104 hero     V -24.8 M -36.7 S -43.3  
+105 diner    V -28.6 M -36.5 S -51.0  
+106 hero     V -24.0 M -37.9 S -65.0  
+107 hero     V -23.6 M -41.1 S -45.6  
+108 hero     V -22.2 M -39.7 S -58.8  
+109 base     V -25.5 M -33.0 S -29.2  
+110 base     V -21.0 M -35.0 S -45.1  
+111 hero     V -21.9 M -34.4 S -37.5  
+112 base     V -20.9 M -34.6 S -57.8  
+113 lab      V -21.9 M -35.2 S -55.7  
+114 morph    V -24.4 M -35.2 S -28.3  roar
+115 hero     V -21.9 M -33.8 S -49.6  
+116 city     V -21.6 M -31.4 S -33.0  smash
+117 city     V -20.4 M -36.3 S -36.8  
+118 hero     V -24.6 M -35.3 S -45.7  
+119 hero     V -21.2 M -32.4 S -46.8  
+120 fall     V -22.4 M -32.1 S -32.9  whoosh
+121 fall     V -22.3 M -32.1 S -28.3  
+122 smash    V -23.9 M -30.8 S -29.2  smash
+123 fight    V -22.8 M -31.2 S -33.5  whoosh
+124 city     V -22.0 M -33.1 S -36.0  
+125 fight    V -22.0 M -33.0 S -31.3  smash
+126 hero     V -21.6 M -32.8 S -44.0  
+127 hero     V -14.9 M -33.0 S -28.7  
+128 clap     V -21.5 M -34.3 S -31.3  boom
+129 heli     V -22.4 M -33.8 S -34.0  boom
+130 city     V -21.3 M -32.2 S -34.5  
+131 hero     V -24.8 M -32.5 S -51.5  
+132 city     V -26.9 M -35.4 S -42.0  
+133 city     V -25.8 M -36.4 S -40.7  
+134 roof     V -20.9 M -38.8 S -50.0  
+135 hero     V -23.8 M -38.1 S -53.8  
+136 hero     V -19.9 M -39.0 S -48.1  
+137 roof     V -19.8 M -41.4 S -49.3  
+138 hero     V -24.4 M -34.9 S -27.6  
+139 monitor  V -22.9 M -34.3 S -31.4  
+140 capsule  V -22.9 M -38.3 S -29.5  whoosh
+141 capsule  V -24.1 M -36.8 S -28.3  boom
+142 arena    V -20.8 M -34.7 S -36.7  
+143 fight    V -17.1 M -35.5 S -32.9  smash
+144 fight    V -20.5 M -35.6 S -32.8  smash
+145 smash    V -20.9 M -34.6 S -27.1  smash
+146 arena    V -21.5 M -32.5 S -35.5  
+147 arena    V -20.5 M -32.6 S -48.2  
+148 hero     V -23.4 M -36.9 S -51.4  
+149 hero     V -23.0 M -39.1 S -49.3  
+150 capsule  V -24.2 M -38.3 S -39.2  
+151 desert   V -21.4 M -38.8 S -46.4  
+152 desert   V -23.7 M -37.0 S -29.5  
+153 mind     V -27.3 M -37.3 S -35.4  
+154 mind     V -20.5 M -37.2 S -48.2  
+155 hero     V -19.2 M -43.7 S -52.1  
+156 hero     V -20.5 M -43.3 S -50.0  
+157 memory   V -19.2 M -40.1 S -37.2  
+158 hero     V -19.4 M -40.7 S -52.1  
+159 mind     V -19.5 M -38.0 S -48.0  
+160 morph    V -23.9 M -36.5 S -38.9  
+161 lab      V -20.6 M -40.0 S -54.1  
+162 lab      V -20.6 M -39.5 S -52.6  
+163 hero     V -25.2 M -36.4 S -56.4  
+164 park     V -21.4 M -37.4 S -49.4  
+165 park     V -22.7 M -37.6 S -43.0  
+166 hero     V -22.1 M -37.6 S -54.3  
+167 park     V -22.5 M -38.5 S -50.0  
+168 park     V -23.3 M -38.7 S -49.4  
+169 hero     V -24.7 M -30.3 S -61.5  
+170 base     V -22.9 M -34.3 S -48.5  
+171 hero     V -22.7 M -35.2 S -31.3  
+172 hero     V -26.3 M -33.2 S -27.1  
+173 endcard  V -22.3 M -33.0 S -34.9  
+174 endcard  V -25.2 M -28.4 S-180.0  

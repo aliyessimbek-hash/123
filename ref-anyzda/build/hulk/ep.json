@@ -1,0 +1,11 @@
+{
+ "gap_default": 0.8,
+ "gap": {"1": 1.0, "2": 0.6, "3": 2.8, "5": 2.8, "7": 1.0, "8": 2.8, "9": 1.2, "11": 2.8, "13": 1.6, "14": 2.8, "16": 2.8, "18": 1.2, "19": 1.6, "20": 2.8, "22": 2.8, "24": 1.2, "25": 1.0, "26": 1.6},
+ "lead": 0.4,
+ "tail": 6.0,
+ "chars": "hgbrjamskvdyet",
+ "flags": ["rain", "dark", "dusk", "dawn", "fire", "smoke", "glow", "heart", "dust", "grey", "jeep", "fair", "truck", "mindbg", "wave", "eyes", "grow", "back", "villain", "merge", "bounce", "lift", "rocket", "crash", "launch", "home", "exile", "hit", "champ", "bus"],
+ "ui_scenes": ["morph", "tank", "jump", "smash", "heli", "count", "gamma", "monitor", "poster", "map", "fall", "fight", "clap", "capsule", "memory", "endcard", "chapter"],
+ "cfg": {"cta": 16,
+   "chapters": {"4": ["1-ТАРАУ", "ТЫНЫШ БАЛА"], "6": ["2-ТАРАУ", "ГАММА"], "9": ["3-ТАРАУ", "ЕКІНШІ АДАМ"], "12": ["4-ТАРАУ", "АҢШЫЛЫҚ"], "15": ["5-ТАРАУ", "ҚАШҚЫН"], "17": ["6-ТАРАУ", "ҚҰБЫЖЫҚ"], "21": ["7-ТАРАУ", "ГЛАДИАТОР"], "23": ["8-ТАРАУ", "БІРІГУ"]}}
+}
