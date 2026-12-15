@@ -2,7 +2,7 @@
 import { renderStill, selectComposition } from "@remotion/renderer";
 import path from "path";
 const BROWSER = "/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell";
-const serveUrl = path.resolve("out/bundle");
+const serveUrl = path.resolve(process.env.BUNDLE || "out/bundle");
 const [outdir, ...jobs] = process.argv.slice(2);
 for (const j of jobs) {
   const [sec, ts] = j.split(":");

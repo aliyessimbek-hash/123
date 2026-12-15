@@ -9,12 +9,12 @@ export const PIC: Record<string, Pic> = {
   zhukov: { src: "zhukov", z: 1.2, fx: 0.55, fy: 0.06 },
   panfilov: { src: "panfilov", z: 1.3, fx: 0.55, fy: 0.08 },
   moldagulova: { src: "moldagulova", z: 1.25, fx: 0.25, fy: 0.12 },
-  koshkarbayev: { src: "koshkarbayev", z: 1.0, fx: 0.5, fy: 0.3 },
-  bigeldinov: { src: "bigeldinov", z: 1.15, fx: 0.5, fy: 0.15 },
-  momyshuly: { src: "momyshuly", z: 1.0, fx: 0.5, fy: 0.3 },
-  mametova: { src: "mametova", z: 1.15, fx: 0.5, fy: 0.12 },
-  paulus: { src: "paulus", z: 1.6, fx: 0.5, fy: 0.25 },
-  halder: { src: "halder", z: 1.2, fx: 0.5, fy: 0.1 }, jambyl: { src: "jambyl", z: 1.2, fx: 0.5, fy: 0.12 }, kaisenov: { src: "" }, bulatov: { src: "" },
+  koshkarbayev: { src: "koshkarbayev", z: 2.8, fx: 0.889, fy: 0.186 },
+  bigeldinov: { src: "bigeldinov", z: 1.5, fx: 0.5, fy: 0.155 },
+  momyshuly: { src: "momyshuly", z: 1.7, fx: 0.864, fy: 0.389 },
+  mametova: { src: "mametova", z: 1.4, fx: 0.43, fy: 0.165 },
+  paulus: { src: "paulus", z: 3.2, fx: 0.195, fy: 0.1 },
+  halder: { src: "halder", z: 3.0, fx: 0.29, fy: 0.646 }, jambyl: { src: "jambyl", z: 1.4, fx: 0.5, fy: 0.378 }, kaisenov: { src: "" }, bulatov: { src: "" },
 };
 export const R5: [Glyph, string][] = [["rail", "КЕҢІСТІК"], ["people", "РЕЗЕРВ"], ["factory", "ТЫЛ"], ["question", "ҚАТЕЛІКТЕР"], ["plane", "ОДАҚТАСТАР"]];
 export const F41 = FR.f41 as [number, number][];

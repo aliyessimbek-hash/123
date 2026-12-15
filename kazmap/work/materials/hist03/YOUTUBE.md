@@ -20,7 +20,19 @@
 • Музыка мен дыбыс эффектілері: арнаның өз туындысы
 
 Суреттер (Wikimedia Commons, қоғамдық игілік):
-{{CREDITS}}
+• Адольф Гитлер — Adolf_Hitler_1937.jpg (PD)
+• Иосиф Сталин — Cropped_Stalin_1943.jpg (PD-USGov-Military-Army)
+• Георгий Жуков — Zhukov-LIFE-1944-1945_cropped.jpg (PD-US)
+• Франц Гальдер — Franz-Halder.jpg (PD-USGov)
+• Иван Панфилов — Photo_of_Ivan_Panfilov.jpg (PD-Russia)
+• Жамбыл Жабаев — Stamp_of_Kazakhstan_128.jpg (PD-KZ-exempt)
+• Бауыржан Момышұлы — Stamps_of_Kazakhstan,_2010-16.jpg (PD-KZ-exempt)
+• Фридрих Паулюс — Пленение_генерал-фельдмаршала_Паулюса_в_г._Сталинграде.jpg (PD-Russia)
+• Талғат Бигелдинов — Talgat_Bigeldinov.jpg (PD-Russia-1996)
+• Мәншүк Мәметова — Manshuk_Mametova_(1).jpg (PD-RU-exempt)
+• Әлия Молдағұлова — Sniper_Aliya_Nurmuhametqyzy_Moldagulova.jpg (PD-Kazakhstan)
+• Рақымжан Қошқарбаев — 2024_Rahymjan_Qoshqarbaev_Kazakh_stamp_(1459).jpg (PD-KZ-exempt)
+• Қошқарбаевтың наградной лист — Кошкарбаев_Ракымжан,_наградной_лист.jpg (PD-RU-exempt)
 
 #тарих #тарихкартада #екіншідүниежүзіліксоғыс
 
