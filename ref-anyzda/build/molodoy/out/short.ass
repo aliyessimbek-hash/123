@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter Display Black,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,7,3,8,60,60,1330,1
+Style: Top,Inter Display Black,88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,9,4,8,40,40,250,1
+Style: Top2,Inter Display Black,104,&H00F0D83E,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,11,5,8,40,40,360,1
+Style: Cta,Inter Display Black,46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,5,2,8,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:28.92,Top,,0,0,0,,MOLODOY
+Dialogue: 0,0:00:00.00,0:00:28.92,Top2,,0,0,0,,{\fad(0,0)}ӘЛЕМ ЧЕМПИОНЫ
+Dialogue: 0,0:00:00.00,0:00:28.92,Cta,,0,0,0,,ТОЛЫҚ ВИДЕО — АРНАДА
+Dialogue: 1,0:00:00.13,0:00:01.73,Sub,,0,0,0,,13 желтоқсан.
+Dialogue: 1,0:00:01.77,0:00:02.65,Sub,,0,0,0,,Сингапур.
+Dialogue: 1,0:00:02.69,0:00:03.61,Sub,,0,0,0,,Финал.
+Dialogue: 1,0:00:03.65,0:00:05.45,Sub,,0,0,0,,Карта артынан карта.
+Dialogue: 1,0:00:05.49,0:00:07.25,Sub,,0,0,0,,Залдағы шу құлақ жарады.
+Dialogue: 1,0:00:07.29,0:00:09.29,Sub,,0,0,0,,Командаластарың саған\Nсенеді.
+Dialogue: 1,0:00:09.33,0:00:12.01,Sub,,0,0,0,,Себебі шешуші сәтте\Nснайпер мылтығы сенің
+Dialogue: 1,0:00:12.05,0:00:12.93,Sub,,0,0,0,,қолыңда.
+Dialogue: 1,0:00:12.97,0:00:15.09,Sub,,0,0,0,,Сен бірінен соң бірін\Nтүсіресің.
+Dialogue: 1,0:00:15.13,0:00:18.61,Sub,,0,0,0,,Ал соңғы картада қолың\Nбір рет те қалтырамайды.
+Dialogue: 1,0:00:18.65,0:00:21.45,Sub,,0,0,0,,Ancient картасы, он үш –\Nжеті.
+Dialogue: 1,0:00:21.49,0:00:22.73,Sub,,0,0,0,,Үш – бір.
+Dialogue: 1,0:00:22.77,0:00:24.86,Sub,,0,0,0,,Сен — әлем чемпионысың!
+Dialogue: 1,0:00:25.33,0:00:27.97,Sub,,0,0,0,,FURIA тарихындағы\Nалғашқы мейджор кубогы
+Dialogue: 1,0:00:28.01,0:00:28.92,Sub,,0,0,0,,көтеріледі.
