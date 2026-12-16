@@ -12,3 +12,8 @@ build/*/voice/old_*/
 build/*/out/*.npz
 build/*/out/sheets/
 build/*/out/web/
+build/*/out/cover.png
+build/*/out/*.jpg.copy
+build/*/out/*_обложка_*.jpg
+build/*/out/Егер_*.mp4
+build/*/out/Shorts_*.mp4
