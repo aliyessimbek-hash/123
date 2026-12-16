@@ -80,7 +80,7 @@
 "text": "Мұнда ақ мұнаралар, гүлді бақтар, мыңдаған бақытты *адамдар*."
 },
 {
-"tag": "titan.m k:shock/point k:shock h:sad@kid",
+"tag": "titan.m k:shock/point@kid k:shock@kid h:sad@kid",
 "sec": "0:54 ТИТАН",
 "text": "Бірақ сен басқа балаларға *ұқсамайсың*."
 },
@@ -595,7 +595,7 @@
 "text": "Сен келесің. Ешкім сенің алдыңда *тұра* алмайды."
 },
 {
-"tag": "wakanda.m s h:angry@armor gauntlet",
+"tag": "wakanda.m v h:angry@armor gauntlet",
 "sec": "8:18 ВАКАНДА",
 "text": "Ақыл тасы — Вижн деген тірі андроидтың *маңдайында*."
 },
@@ -695,7 +695,7 @@
 "text": "Кешке сен шағын үйіңнің алдында отырып, жұлдыздарға *қарайсың*. Балалық шағыңдағыдай."
 },
 {
-"tag": "garden.m r:angry i:angry h:neutral@farm",
+"tag": "garden.m r:angry h:neutral@farm",
 "sec": "9:28 БАҚ",
 "text": "Бірақ үш аптадан кейін батырлар сені *табады*."
 },
