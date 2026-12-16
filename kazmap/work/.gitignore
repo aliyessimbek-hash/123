@@ -9,3 +9,7 @@ public/hist3/*.wav
 public/fonts/
 out/
 __pycache__/
+public/hist4/t/
+public/hist4/*.mp3
+public/hist4/*.wav
+materials/hist04/raw/

@@ -1,4 +1,5 @@
 import React from "react";
-import { Hist3Comps } from "./hist3/Full3";
-import { Thumb3Comp } from "./hist3/Thumb3";
-export const Root: React.FC = () => <><Hist3Comps /><Thumb3Comp /></>;
+import { Hist4Comps } from "./hist4/Full4";
+import { Thumb4Comp } from "./hist4/Thumb4";
+// №3 (hist3) is finished and delivered; its compositions stay in src/hist3 and can be re-enabled here.
+export const Root: React.FC = () => <><Hist4Comps /><Thumb4Comp /></>;
