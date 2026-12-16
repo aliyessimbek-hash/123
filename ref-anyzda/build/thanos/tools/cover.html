@@ -30,6 +30,9 @@
   <filter id="rough2"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="9"/><feDisplacementMap in="SourceGraphic" scale="14"/></filter>
   <clipPath id="leftClip"><path id="tear" d="M0,0 L905,0 L880,70 L900,120 L858,200 L878,260 L840,350 L860,420 L818,520 L838,590 L800,690 L818,760 L780,860 L796,930 L760,1080 L0,1080Z"/></clipPath>
   <radialGradient id="vig" cx="0.5" cy="0.5" r="0.75"><stop offset="0.6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.5"/></radialGradient>
+  <linearGradient id="skinS" x1="0" y1="0" x2="1" y2="0.5"><stop offset="0" stop-color="#C0A4E4"/><stop offset="0.45" stop-color="#9A78C2"/><stop offset="1" stop-color="#5E4090"/></linearGradient>
+  <linearGradient id="goldS" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF3A0"/><stop offset="0.4" stop-color="#FFC81E"/><stop offset="1" stop-color="#B66A00"/></linearGradient>
+  <linearGradient id="armB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3C52A0"/><stop offset="1" stop-color="#18204A"/></linearGradient>
 </defs>
 
 <!-- ================= ОҢ ЖАҚ: ТИТАН ӘЛЕМІ ================= -->
@@ -72,88 +75,81 @@
 </g>
 <g fill="#8A6A94" opacity="0.6"><path d="M1118,66 l30,-10 l18,14 l-40,6Z"/><path d="M1596,296 l24,-8 l12,12 l-30,4Z"/></g>
 
-<!-- ===== ТИТАН ===== -->
-<g id="titan" stroke="#160C22" stroke-linejoin="round" stroke-linecap="round">
-  <!-- оң қол (көрерменге қарай оң жақта, төмен) -->
-  <path d="M1650,500 C1720,560 1760,660 1770,800" fill="none" stroke="#160C22" stroke-width="168"/>
-  <path d="M1650,500 C1720,560 1760,660 1770,800" fill="none" stroke="url(#skinL)" stroke-width="152"/>
-  <path d="M1712,560 C1740,620 1752,690 1756,760" fill="none" stroke="#4A3878" stroke-width="30" opacity="0.6"/>
-  <!-- дене -->
-  <path d="M1130,500 C1180,450 1290,440 1390,440 C1500,440 1610,450 1670,500 L1640,1080 L1160,1080Z" fill="url(#skin)" stroke-width="7"/>
-  <!-- кеуде бұлшықеттері -->
-  <path d="M1220,540 C1260,520 1360,515 1385,540 C1390,600 1370,660 1300,672 C1250,676 1215,650 1205,610Z" fill="#8670B8" stroke-width="5"/>
-  <path d="M1400,540 C1430,515 1530,520 1570,545 C1585,610 1560,660 1500,672 C1440,676 1405,650 1398,600Z" fill="#7864AC" stroke-width="5"/>
-  <path d="M1240,560 C1280,545 1340,545 1360,560" fill="none" stroke="#B4A2DC" stroke-width="8" opacity="0.7"/>
-  <path d="M1300,700 L1300,800 M1480,700 L1480,800 M1390,690 L1390,820" stroke="#5A4380" stroke-width="6" fill="none"/>
-  <!-- жарқыраған көгілдір сызықтар (өз белгісі емес, тек жарық) -->
-  <path d="M1170,560 L1650,540 L1640,1080 L1160,1080Z" fill="#2E3E7A" stroke-width="7"/>
-  <path d="M1230,520 C1300,500 1480,500 1580,520 L1560,760 C1500,820 1300,820 1240,760Z" fill="url(#gold)" stroke-width="7"/>
-  <path d="M1400,520 L1400,800 M1260,620 C1330,660 1470,660 1550,620" fill="none" stroke="#B06A00" stroke-width="7"/>
-  <rect x="1180" y="900" width="460" height="56" fill="url(#gold)" stroke-width="6"/>
+<!-- ===== ТИТАН (Танос тәрізді, өз сызбамыз) ===== -->
+<g id="titan" stroke="#1A0E2C" stroke-linejoin="round" stroke-linecap="round" transform="translate(30,46) scale(1.0)">
+  <!-- артқы жарық -->
+  <ellipse cx="1430" cy="330" rx="330" ry="360" fill="#FF9A50" opacity="0.28" filter="url(#softglow)" stroke="none"/>
+  <!-- иық, дене -->
+  <path d="M1080,1080 L1120,700 C1130,620 1210,590 1300,580 L1560,580 C1660,590 1740,630 1760,720 L1810,1080Z" fill="url(#armB)" stroke-width="8"/>
+  <!-- кеуде пластинасы -->
+  <path d="M1230,600 C1320,570 1540,570 1630,600 L1600,830 C1540,880 1320,880 1260,830Z" fill="url(#goldS)" stroke-width="8"/>
+  <path d="M1430,590 L1430,860 M1262,690 C1340,740 1520,740 1598,690" fill="none" stroke="#9A5A00" stroke-width="8"/>
+  <path d="M1250,620 C1330,598 1420,596 1428,600" fill="none" stroke="#FFF7B0" stroke-width="8" opacity="0.8"/>
   <!-- мойын -->
-  <path d="M1310,400 L1470,400 L1520,500 C1460,530 1320,530 1260,500Z" fill="#6A5698" stroke-width="6"/>
-  <path d="M1330,470 C1370,500 1410,500 1450,470" fill="none" stroke="#5A4380" stroke-width="6"/>
-  <path d="M1560,480 C1620,400 1740,410 1790,490 C1800,550 1760,600 1700,610 C1640,580 1590,540 1560,480Z" fill="url(#gold)" stroke-width="7"/>
-  <path d="M1610,470 C1670,440 1730,450 1760,490" fill="none" stroke="#FFF3A0" stroke-width="7" opacity="0.8"/>
-  <path d="M1640,560 C1690,580 1730,570 1760,540" fill="none" stroke="#B06A00" stroke-width="6"/>
-  <path d="M1250,500 C1220,420 1100,420 1060,500 C1050,560 1100,600 1160,600 C1210,580 1240,550 1250,500Z" fill="url(#gold)" stroke-width="7"/>
-  <path d="M1110,470 C1150,445 1210,450 1235,490" fill="none" stroke="#FFF3A0" stroke-width="7" opacity="0.8"/>
-  <!-- созылған қол -->
-  <path d="M1150,540 C1100,560 1040,572 975,565" fill="none" stroke="#160C22" stroke-width="166"/>
-  <path d="M1150,540 C1100,560 1040,572 975,565" fill="none" stroke="url(#skinL)" stroke-width="150"/>
-  <g fill="none" stroke="#45F2E6" stroke-width="4" filter="url(#glow)" opacity="0.9"><path d="M1130,500 l-20,22 l8,20 l-24,18"/></g>
-  <g transform="translate(1048,566) rotate(-8)">
-    <path d="M-52,-100 L52,-90 L64,90 L-54,100Z" fill="url(#gold)" stroke-width="7"/>
-    <path d="M-30,-70 L30,-66 L36,70 L-32,74Z" fill="#F0A000" stroke="#8A5200" stroke-width="4"/>
-    <g stroke-width="4" filter="url(#glow)"><path d="M0,-78 l11,13 l-11,13 l-11,-13Z" fill="#B06AFF"/><path d="M0,-48 l11,13 l-11,13 l-11,-13Z" fill="#4AB2FF"/><path d="M0,-18 l11,13 l-11,13 l-11,-13Z" fill="#FF3E4A"/><path d="M0,12 l11,13 l-11,13 l-11,-13Z" fill="#FFA43A"/><path d="M0,42 l11,13 l-11,13 l-11,-13Z" fill="#4AE07A"/><path d="M0,72 l11,13 l-11,13 l-11,-13Z" fill="#FFE24A"/></g>
-  </g>
-  <!-- алақан мен саусақтар (көрерменге созылған) -->
-  <g>
-    <g fill="none" stroke="#160C22" stroke-width="66"><path d="M975,490 L962,398"/><path d="M915,500 L842,418"/><path d="M895,540 L798,505"/><path d="M898,585 L806,602"/><path d="M915,625 L856,676"/></g>
-    <ellipse cx="930" cy="560" rx="84" ry="96" fill="#160C22"/>
-    <g fill="none" stroke="#F2B21A" stroke-width="52"><path d="M975,490 L962,398"/><path d="M915,500 L842,418"/><path d="M895,540 L798,505"/><path d="M898,585 L806,602"/><path d="M915,625 L856,676"/></g>
-    <ellipse cx="930" cy="560" rx="76" ry="88" fill="#F2B21A"/>
-    <path d="M880,520 C905,560 905,600 890,625 M915,505 C940,530 960,560 965,600" fill="none" stroke="#5A4380" stroke-width="5"/>
-    <g fill="none" stroke="#5A4380" stroke-width="5"><path d="M870,452 l12,14"/><path d="M836,512 l16,4"/><path d="M842,600 l16,-2"/><path d="M872,662 l12,-10"/><path d="M962,440 l4,16"/></g>
-    <g fill="#FFE070" opacity="0.9"><ellipse cx="962" cy="398" rx="13" ry="10"/><ellipse cx="842" cy="418" rx="13" ry="10"/><ellipse cx="798" cy="505" rx="13" ry="10"/><ellipse cx="806" cy="602" rx="13" ry="10"/><ellipse cx="856" cy="676" rx="13" ry="10"/></g>
-  </g>
-  <circle cx="930" cy="560" r="70" fill="#FFC86A" opacity="0.3" filter="url(#softglow)" stroke="none"/>
-
-  <!-- БАС -->
-  <path d="M1268,300 C1262,200 1310,140 1392,138 C1476,140 1522,200 1516,300 C1514,360 1500,410 1470,440 C1440,462 1344,462 1314,440 C1284,410 1270,360 1268,300Z" fill="url(#skin)" stroke-width="7"/>
+  <path d="M1310,500 L1550,500 L1600,600 C1520,625 1340,625 1260,600Z" fill="url(#skinS)" stroke-width="8"/>
+  <path d="M1340,560 C1390,600 1470,600 1520,560" fill="none" stroke="#4A3070" stroke-width="7"/>
+  <!-- сол иық сауыты -->
+  <path d="M1270,560 C1200,500 1080,500 1010,570 C970,630 990,720 1070,750 C1170,740 1260,670 1270,560Z" fill="url(#goldS)" stroke-width="8"/>
+  <path d="M1090,560 C1130,536 1200,540 1236,590" fill="none" stroke="#FFF7B0" stroke-width="8" opacity="0.8"/>
+  <path d="M1070,650 C1110,690 1170,690 1220,650" fill="none" stroke="#9A5A00" stroke-width="7"/>
+  <!-- оң иық сауыты -->
+  <path d="M1560,560 C1630,490 1770,500 1830,580 C1860,660 1820,740 1740,760 C1650,740 1570,670 1560,560Z" fill="url(#goldS)" stroke-width="8"/>
+  <path d="M1640,545 C1700,520 1770,540 1796,600" fill="none" stroke="#FFF7B0" stroke-width="8" opacity="0.7"/>
+  <path d="M1620,660 C1680,700 1750,700 1800,660" fill="none" stroke="#9A5A00" stroke-width="7"/>
+  <!-- БАС: үлкен жақ -->
+  <path d="M1252,330 C1236,205 1310,122 1428,120 C1548,122 1618,208 1602,332 C1598,400 1582,452 1552,492 C1528,530 1484,562 1428,566 C1372,562 1328,530 1304,492 C1274,452 1256,400 1252,330Z" fill="url(#skinS)" stroke-width="9"/>
+  <!-- көлеңке (оң жақ) -->
+  <path d="M1500,128 C1590,160 1620,250 1602,340 C1596,420 1570,480 1530,520 C1500,550 1470,562 1440,566 C1500,500 1520,400 1520,300 C1520,220 1514,170 1500,128Z" fill="#2A1450" opacity="0.38" stroke="none"/>
   <!-- құлақтар -->
-  <path d="M1272,280 C1244,270 1238,320 1262,345 C1268,350 1276,340 1278,330Z" fill="#7864AC" stroke-width="6"/>
-  <path d="M1512,280 C1540,270 1546,320 1522,345 C1516,350 1508,340 1506,330Z" fill="#6A5698" stroke-width="6"/>
-  <!-- бас сүйек жарқылы мен тыртық -->
-  <ellipse cx="1360" cy="175" rx="50" ry="20" fill="#C4B4EC" opacity="0.55" stroke="none" transform="rotate(-12 1360 175)"/>
-  
-  <!-- маңдай әжімдері -->
-  <path d="M1330,215 C1360,205 1420,205 1452,215 M1344,235 C1370,227 1410,227 1438,235" fill="none" stroke="#5A4380" stroke-width="5"/>
-  <path d="M1300,420 C1320,470 1360,498 1392,500 C1424,498 1464,470 1484,420 C1470,440 1440,452 1392,456 C1344,452 1314,440 1300,420Z" fill="#8E6EAE" stroke-width="6"/>
-  <path d="M1345,470 C1370,482 1414,482 1440,470 M1355,486 C1375,494 1410,494 1430,486" fill="none" stroke="#4E3A76" stroke-width="5"/>
-  <path d="M1392,456 L1392,498 M1360,460 L1364,494 M1424,460 L1420,494" stroke="#4E3A76" stroke-width="4" fill="none"/>
-  <!-- ашық ауыз (айқай) -->
-  <path d="M1340,396 C1360,402 1424,402 1444,396 C1450,428 1436,456 1392,458 C1348,456 1334,428 1340,396Z" fill="#5A0E1E" stroke-width="5"/>
-  <path d="M1345,399 C1370,404 1414,404 1439,399 L1436,413 C1410,416 1374,416 1348,413Z" fill="#F4F0F6" stroke-width="3"/>
-  <path d="M1362,450 C1380,454 1404,454 1422,450 L1418,440 C1400,444 1384,444 1366,440Z" fill="#E8E2EE" stroke-width="3"/>
-  <ellipse cx="1392" cy="436" rx="26" ry="8" fill="#B23A4A" stroke="none"/>
+  <path d="M1262,300 C1226,290 1218,350 1250,384 C1260,392 1270,384 1272,370Z" fill="#8A68B0" stroke-width="7"/>
+  <path d="M1594,300 C1630,290 1638,350 1606,384 C1596,392 1586,384 1584,370Z" fill="#6A4A98" stroke-width="7"/>
+  <!-- төбе жарқылы -->
+  <ellipse cx="1370" cy="165" rx="70" ry="26" fill="#E0D0FF" opacity="0.55" stroke="none" transform="rotate(-14 1370 165)"/>
+  <!-- мандай әжімдері -->
+  <path d="M1330,228 C1380,214 1470,214 1520,228 M1344,252 C1390,240 1460,240 1508,252" fill="none" stroke="#4A3070" stroke-width="6"/>
+  <!-- қабақ жоталары -->
+  <path d="M1282,286 C1326,278 1384,296 1418,338 L1406,346 C1372,320 1326,308 1290,314Z" fill="#5A3C88" stroke-width="7"/>
+  <path d="M1574,286 C1530,278 1472,296 1438,338 L1450,346 C1484,320 1530,308 1566,314Z" fill="#4A3076" stroke-width="7"/>
+  <!-- көз ұясы көлеңкесі -->
+  <ellipse cx="1354" cy="340" rx="44" ry="22" fill="#3A2460" opacity="0.7" stroke="none"/>
+  <ellipse cx="1502" cy="340" rx="44" ry="22" fill="#2E1A52" opacity="0.7" stroke="none"/>
+  <!-- көздер -->
+  <path d="M1318,342 C1334,326 1368,326 1390,342 C1368,354 1336,354 1318,342Z" fill="#F2F6FF" stroke-width="5"/>
+  <path d="M1538,342 C1522,326 1488,326 1466,342 C1488,354 1520,354 1538,342Z" fill="#F2F6FF" stroke-width="5"/>
+  <circle cx="1354" cy="341" r="12" fill="#2A6AD0" stroke="none"/><circle cx="1502" cy="341" r="12" fill="#2A6AD0" stroke="none"/>
+  <circle cx="1354" cy="341" r="6" fill="#06101E" stroke="none"/><circle cx="1502" cy="341" r="6" fill="#06101E" stroke="none"/>
+  <circle cx="1350" cy="336" r="3" fill="#fff" stroke="none"/><circle cx="1498" cy="336" r="3" fill="#fff" stroke="none"/>
+  <!-- төменгі қабақ әжімі -->
+  <path d="M1318,352 C1340,362 1366,362 1384,352 M1472,352 C1490,362 1516,362 1538,352" fill="none" stroke="#4A3070" stroke-width="5"/>
   <!-- мұрын -->
-  <path d="M1380,300 C1376,330 1362,340 1366,352 C1376,362 1408,362 1418,352 C1422,340 1408,330 1404,300" fill="#7864AC" stroke-width="5"/>
-  <path d="M1370,352 C1378,346 1384,346 1388,352 M1396,352 C1400,346 1406,346 1414,352" fill="none" stroke-width="4"/>
-  <!-- ашулы қастар мен жарқыраған көздер -->
-  <path d="M1300,252 L1378,282 L1372,262 L1306,236Z" fill="#6A4E96" stroke-width="5"/>
-  <path d="M1484,252 L1406,282 L1412,262 L1478,236Z" fill="#6A4E96" stroke-width="5"/>
-  <path d="M1312,272 C1330,262 1358,270 1372,288 C1350,298 1326,294 1312,272Z" fill="#1A0E26" stroke="none"/>
-  <path d="M1472,272 C1454,262 1426,270 1412,288 C1434,298 1458,294 1472,272Z" fill="#1A0E26" stroke="none"/>
-  <g filter="url(#glow)" stroke="none">
-    <path d="M1318,276 C1334,268 1356,274 1366,287 C1348,293 1330,290 1318,276Z" fill="#9FD0FF"/>
-    <path d="M1466,276 C1450,268 1428,274 1418,287 C1436,293 1454,290 1466,276Z" fill="#9FD0FF"/>
+  <path d="M1418,330 C1408,380 1384,398 1388,420 C1404,438 1452,438 1468,420 C1472,398 1448,380 1438,330" fill="#7A58A4" stroke-width="6"/>
+  <path d="M1396,424 C1408,416 1418,418 1424,426 M1432,426 C1438,418 1448,416 1460,424" fill="none" stroke-width="5"/>
+  <!-- бет қатпарлары -->
+  <path d="M1332,404 C1322,440 1334,474 1352,496 M1524,404 C1534,440 1522,474 1504,496" fill="none" stroke="#4A3070" stroke-width="6"/>
+  <path d="M1290,380 C1292,420 1306,452 1326,474 M1566,380 C1564,420 1550,452 1530,474" fill="none" stroke="#4A3070" stroke-width="5" opacity="0.8"/>
+  <!-- ауыз: қатал, жабық -->
+  <path d="M1358,492 C1380,474 1476,474 1498,492 C1470,484 1386,484 1358,492Z" fill="#4A1C48" stroke-width="6"/>
+  <path d="M1358,494 C1386,478 1470,478 1498,494" fill="none" stroke="#2A0E2C" stroke-width="7"/>
+  <!-- иек және қатпарлар -->
+  <path d="M1336,512 C1372,540 1484,540 1520,512" fill="none" stroke="#4A3070" stroke-width="6"/>
+  <g fill="none" stroke="#3E2762" stroke-width="6">
+    <path d="M1386,520 C1384,536 1386,552 1390,562"/><path d="M1408,524 C1407,540 1408,554 1410,566"/><path d="M1430,526 L1430,568"/><path d="M1452,524 C1453,540 1452,554 1450,566"/><path d="M1474,520 C1476,536 1474,552 1470,562"/>
   </g>
-  <circle cx="1346" cy="281" r="5" fill="#0A1A3A" stroke="none"/><circle cx="1438" cy="281" r="5" fill="#0A1A3A" stroke="none"/>
-  <!-- бет сызықтары -->
-  <path d="M1330,320 C1325,345 1330,370 1340,385 M1454,320 C1459,345 1454,370 1444,385" fill="none" stroke="#5A4380" stroke-width="5"/>
+  <!-- алтын қолғап жұдырығы (алты тас) -->
+  <path d="M1190,1080 L1060,820 L1000,760" fill="none" stroke="#1A0E2C" stroke-width="150"/>
+  <path d="M1190,1080 L1060,820 L1000,760" fill="none" stroke="url(#goldS)" stroke-width="132"/>
+  <path d="M1000,820 L1110,760" stroke="#9A5A00" stroke-width="8" fill="none"/>
+  <circle cx="1084" cy="460" r="170" fill="#FFC060" opacity="0.38" filter="url(#softglow)" stroke="none"/>
+  <g transform="translate(-80,40) scale(0.9)">
+    <path d="M960,470 C960,410 1010,380 1084,380 C1160,380 1210,410 1210,470 L1214,600 C1214,660 1160,710 1090,712 C1010,710 962,660 962,600Z" fill="url(#goldS)" stroke-width="9"/>
+    <path d="M980,420 C1020,396 1150,394 1196,420" fill="none" stroke="#FFF7B0" stroke-width="9" opacity="0.8"/>
+    <g fill="none" stroke="#9A5A00" stroke-width="7"><path d="M1004,470 L1004,530 M1048,466 L1048,534 M1094,464 L1094,536 M1140,466 L1140,534 M1184,470 L1184,530"/><path d="M980,570 C1040,590 1140,590 1196,570"/></g>
+    <rect x="996" y="598" width="176" height="86" rx="18" fill="#C07800" stroke-width="7"/>
+    <g stroke-width="5" filter="url(#glow)"><path d="M1018,452 l14,16 l-14,16 l-14,-16Z" fill="#B06AFF"/><path d="M1062,436 l14,16 l-14,16 l-14,-16Z" fill="#4AB2FF"/><path d="M1106,436 l14,16 l-14,16 l-14,-16Z" fill="#FF3E4A"/><path d="M1150,452 l14,16 l-14,16 l-14,-16Z" fill="#FFA43A"/><path d="M1084,488 l14,16 l-14,16 l-14,-16Z" fill="#4AE07A"/><path d="M1084,540 l14,16 l-14,16 l-14,-16Z" fill="#FFE24A"/></g>
+  </g>
+  <!-- жарықтар -->
+  <g fill="#FFD49A" opacity="0.9" stroke="none"><circle cx="940" cy="390" r="4"/><circle cx="1240" cy="360" r="3"/><circle cx="1010" cy="340" r="5"/><circle cx="1230" cy="740" r="4"/><circle cx="930" cy="640" r="3"/></g>
 </g>
-
 <!-- шаң мен ұшқындар -->
 <g fill="#FFD49A" id="sparks" opacity="0.9"></g>
 <!-- жердегі қирандылар -->
@@ -298,6 +294,7 @@
     <text x="1340" y="1006" font-size="112" fill="#fff" stroke="#111" stroke-width="6" paint-order="stroke">БОЛЫП ТУЫЛСАҢ ШЕ<tspan font-size="150" fill="#F21A24">?</tspan></text>
   </g>
 </g>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.12 0"/></filter><rect width="1920" height="1080" filter="url(#grain)"/>
 <rect width="1920" height="1080" fill="url(#vig)"/>
 <script>
   // жұлдыздар мен ұшқындар (тұрақты кездейсоқ)

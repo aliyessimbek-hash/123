@@ -1,0 +1,310 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../../engine/node_modules/@fontsource/oswald/700.css">
+<link rel="stylesheet" href="../../../../engine/node_modules/@fontsource/montserrat/900.css">
+<style>html,body{margin:0;background:#000;overflow:hidden}svg{display:block}</style></head><body>
+<!-- Мұқаба «Егер сен Танос болып туылсаң ше?»: сол жақта — бала (0 жас), оң жақта — Титан (өз дизайнымыз, белгісіз/логотипсіз) -->
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7CF97"/><stop offset="0.6" stop-color="#EBA766"/><stop offset="1" stop-color="#C9763C"/></linearGradient>
+  <linearGradient id="winSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3F86D8"/><stop offset="1" stop-color="#9FD0F2"/></linearGradient>
+  <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D99A5A"/><stop offset="1" stop-color="#A9662E"/></linearGradient>
+  <linearGradient id="woodV" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B8763C"/><stop offset="0.45" stop-color="#E2A666"/><stop offset="1" stop-color="#A8652C"/></linearGradient>
+  <radialGradient id="lampG"><stop offset="0" stop-color="#FFE7A8" stop-opacity="0.95"/><stop offset="1" stop-color="#FFB45A" stop-opacity="0"/></radialGradient>
+  <radialGradient id="babySkin" cx="0.42" cy="0.38" r="0.7"><stop offset="0" stop-color="#FFE2CC"/><stop offset="0.75" stop-color="#F7C3A0"/><stop offset="1" stop-color="#E6A07C"/></radialGradient>
+  <linearGradient id="onesie" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9CC4F0"/><stop offset="1" stop-color="#5E8FD0"/></linearGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#170830"/><stop offset="0.35" stop-color="#4A1868"/><stop offset="0.62" stop-color="#A63A78"/><stop offset="0.85" stop-color="#F0844A"/><stop offset="1" stop-color="#FFB060"/></linearGradient>
+  <radialGradient id="neb" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#C05AE0" stop-opacity="0.55"/><stop offset="1" stop-color="#C05AE0" stop-opacity="0"/></radialGradient>
+  <radialGradient id="backlight" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFC27A" stop-opacity="0.75"/><stop offset="0.5" stop-color="#E0608A" stop-opacity="0.35"/><stop offset="1" stop-color="#E0608A" stop-opacity="0"/></radialGradient>
+  <radialGradient id="planet" cx="0.35" cy="0.35" r="0.75"><stop offset="0" stop-color="#F2B8E0"/><stop offset="0.6" stop-color="#9A4AA8"/><stop offset="1" stop-color="#3A1650"/></radialGradient>
+  <radialGradient id="skin" cx="0.4" cy="0.3" r="0.8"><stop offset="0" stop-color="#A58BC4"/><stop offset="0.6" stop-color="#8E6EAE"/><stop offset="1" stop-color="#5A4380"/></radialGradient>
+  <linearGradient id="skinL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8E78BE"/><stop offset="1" stop-color="#57448A"/></linearGradient>
+  <linearGradient id="obs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5A6070"/><stop offset="0.45" stop-color="#2C303C"/><stop offset="1" stop-color="#14161E"/></linearGradient>
+  <linearGradient id="stoneB" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2A2630"/><stop offset="0.5" stop-color="#5E5866"/><stop offset="1" stop-color="#24202A"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF7A0"/><stop offset="0.45" stop-color="#FFD21E"/><stop offset="1" stop-color="#F08A00"/></linearGradient>
+  <linearGradient id="redBrush" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7A0A10"/><stop offset="0.25" stop-color="#D8141E"/><stop offset="0.8" stop-color="#C40E18"/><stop offset="1" stop-color="#6A060C"/></linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+  <filter id="blur3"><feGaussianBlur stdDeviation="3"/></filter>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000" flood-opacity="0.55"/></filter>
+  <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="22"/></filter>
+  <filter id="rough2"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="9"/><feDisplacementMap in="SourceGraphic" scale="14"/></filter>
+  <clipPath id="leftClip"><path id="tear" d="M0,0 L905,0 L880,70 L900,120 L858,200 L878,260 L840,350 L860,420 L818,520 L838,590 L800,690 L818,760 L780,860 L796,930 L760,1080 L0,1080Z"/></clipPath>
+  <radialGradient id="vig" cx="0.5" cy="0.5" r="0.75"><stop offset="0.6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.5"/></radialGradient>
+</defs>
+
+<!-- ================= ОҢ ЖАҚ: ТИТАН ӘЛЕМІ ================= -->
+<rect width="1920" height="1080" fill="url(#sky)"/>
+<g opacity="0.9">
+  <ellipse cx="1180" cy="230" rx="520" ry="260" fill="url(#neb)"/>
+  <ellipse cx="1700" cy="420" rx="380" ry="220" fill="url(#neb)" opacity="0.7"/>
+</g>
+<g fill="#fff" id="stars"></g>
+<!-- сақиналы планета -->
+<g transform="translate(1760,170)">
+  <ellipse rx="230" ry="46" fill="none" stroke="#F6C8E8" stroke-width="10" opacity="0.65" transform="rotate(-14)"/>
+  <circle r="128" fill="url(#planet)" stroke="#1A0E26" stroke-width="6"/>
+  <path d="M-225,40 A230,46 -14 0 0 225,-40" transform="rotate(-14) rotate(14)" fill="none" stroke="#F6C8E8" stroke-width="10" opacity="0.85"/>
+</g>
+<circle cx="1010" cy="150" r="34" fill="#E6C0F0" opacity="0.7"/>
+<!-- артқы жарық -->
+<ellipse cx="1390" cy="520" rx="640" ry="520" fill="url(#backlight)"/>
+<!-- қираған мұнаралар -->
+<g stroke="#120A1C" stroke-width="5" stroke-linejoin="round">
+  <path d="M905,1080 L905,300 L940,250 L960,290 L985,240 L1000,330 L1000,1080Z" fill="#3A2450"/>
+  <path d="M1010,1080 L1010,430 L1040,400 L1060,460 L1085,410 L1090,1080Z" fill="#2E1C42"/>
+  <path d="M1740,1080 L1740,360 L1770,320 L1800,380 L1830,300 L1850,370 L1850,1080Z" fill="#3A2450"/>
+  <path d="M1840,1080 L1840,250 L1870,200 L1905,270 L1920,240 L1920,1080Z" fill="#2E1C42"/>
+</g>
+<g fill="#FF9A4A" opacity="0.85">
+  <rect x="925" y="360" width="16" height="22"/><rect x="960" y="420" width="16" height="22"/><rect x="925" y="500" width="16" height="22"/><rect x="960" y="580" width="16" height="22"/>
+  <rect x="1030" y="480" width="14" height="20"/><rect x="1060" y="560" width="14" height="20"/>
+  <rect x="1760" y="420" width="16" height="22"/><rect x="1800" y="490" width="16" height="22"/><rect x="1765" y="570" width="16" height="22"/>
+  <rect x="1865" y="320" width="16" height="22"/><rect x="1875" y="420" width="16" height="22"/>
+</g>
+<!-- ұшып жүрген тастар -->
+<g stroke="#120A1C" stroke-width="5" stroke-linejoin="round" fill="#5A4064">
+  <path d="M1110,70 l40,-14 l26,22 l-12,34 l-40,6 l-22,-24Z"/>
+  <path d="M1590,300 l30,-10 l20,18 l-10,26 l-30,4 l-16,-18Z"/>
+  <path d="M960,470 l22,-8 l16,14 l-8,20 l-22,4 l-12,-14Z"/>
+  <path d="M1855,560 l26,-8 l18,16 l-10,22 l-26,4 l-14,-16Z"/>
+  <path d="M1250,60 l18,-6 l12,10 l-6,16 l-18,2 l-10,-10Z"/>
+  <path d="M1680,640 l22,-6 l14,14 l-8,18 l-22,2 l-12,-14Z"/>
+</g>
+<g fill="#8A6A94" opacity="0.6"><path d="M1118,66 l30,-10 l18,14 l-40,6Z"/><path d="M1596,296 l24,-8 l12,12 l-30,4Z"/></g>
+
+<!-- ===== ТИТАН ===== -->
+<g id="titan" stroke="#160C22" stroke-linejoin="round" stroke-linecap="round">
+  <!-- оң қол (көрерменге қарай оң жақта, төмен) -->
+  <path d="M1650,500 C1720,560 1760,660 1770,800" fill="none" stroke="#160C22" stroke-width="168"/>
+  <path d="M1650,500 C1720,560 1760,660 1770,800" fill="none" stroke="url(#skinL)" stroke-width="152"/>
+  <path d="M1712,560 C1740,620 1752,690 1756,760" fill="none" stroke="#4A3878" stroke-width="30" opacity="0.6"/>
+  <!-- дене -->
+  <path d="M1130,500 C1180,450 1290,440 1390,440 C1500,440 1610,450 1670,500 L1640,1080 L1160,1080Z" fill="url(#skin)" stroke-width="7"/>
+  <!-- кеуде бұлшықеттері -->
+  <path d="M1220,540 C1260,520 1360,515 1385,540 C1390,600 1370,660 1300,672 C1250,676 1215,650 1205,610Z" fill="#8670B8" stroke-width="5"/>
+  <path d="M1400,540 C1430,515 1530,520 1570,545 C1585,610 1560,660 1500,672 C1440,676 1405,650 1398,600Z" fill="#7864AC" stroke-width="5"/>
+  <path d="M1240,560 C1280,545 1340,545 1360,560" fill="none" stroke="#B4A2DC" stroke-width="8" opacity="0.7"/>
+  <path d="M1300,700 L1300,800 M1480,700 L1480,800 M1390,690 L1390,820" stroke="#5A4380" stroke-width="6" fill="none"/>
+  <!-- жарқыраған көгілдір сызықтар (өз белгісі емес, тек жарық) -->
+  <path d="M1170,560 L1650,540 L1640,1080 L1160,1080Z" fill="#2E3E7A" stroke-width="7"/>
+  <path d="M1230,520 C1300,500 1480,500 1580,520 L1560,760 C1500,820 1300,820 1240,760Z" fill="url(#gold)" stroke-width="7"/>
+  <path d="M1400,520 L1400,800 M1260,620 C1330,660 1470,660 1550,620" fill="none" stroke="#B06A00" stroke-width="7"/>
+  <rect x="1180" y="900" width="460" height="56" fill="url(#gold)" stroke-width="6"/>
+  <!-- мойын -->
+  <path d="M1310,400 L1470,400 L1520,500 C1460,530 1320,530 1260,500Z" fill="#6A5698" stroke-width="6"/>
+  <path d="M1330,470 C1370,500 1410,500 1450,470" fill="none" stroke="#5A4380" stroke-width="6"/>
+  <path d="M1560,480 C1620,400 1740,410 1790,490 C1800,550 1760,600 1700,610 C1640,580 1590,540 1560,480Z" fill="url(#gold)" stroke-width="7"/>
+  <path d="M1610,470 C1670,440 1730,450 1760,490" fill="none" stroke="#FFF3A0" stroke-width="7" opacity="0.8"/>
+  <path d="M1640,560 C1690,580 1730,570 1760,540" fill="none" stroke="#B06A00" stroke-width="6"/>
+  <path d="M1250,500 C1220,420 1100,420 1060,500 C1050,560 1100,600 1160,600 C1210,580 1240,550 1250,500Z" fill="url(#gold)" stroke-width="7"/>
+  <path d="M1110,470 C1150,445 1210,450 1235,490" fill="none" stroke="#FFF3A0" stroke-width="7" opacity="0.8"/>
+  <!-- созылған қол -->
+  <path d="M1150,540 C1100,560 1040,572 975,565" fill="none" stroke="#160C22" stroke-width="166"/>
+  <path d="M1150,540 C1100,560 1040,572 975,565" fill="none" stroke="url(#skinL)" stroke-width="150"/>
+  <g fill="none" stroke="#45F2E6" stroke-width="4" filter="url(#glow)" opacity="0.9"><path d="M1130,500 l-20,22 l8,20 l-24,18"/></g>
+  <g transform="translate(1048,566) rotate(-8)">
+    <path d="M-52,-100 L52,-90 L64,90 L-54,100Z" fill="url(#gold)" stroke-width="7"/>
+    <path d="M-30,-70 L30,-66 L36,70 L-32,74Z" fill="#F0A000" stroke="#8A5200" stroke-width="4"/>
+    <g stroke-width="4" filter="url(#glow)"><path d="M0,-78 l11,13 l-11,13 l-11,-13Z" fill="#B06AFF"/><path d="M0,-48 l11,13 l-11,13 l-11,-13Z" fill="#4AB2FF"/><path d="M0,-18 l11,13 l-11,13 l-11,-13Z" fill="#FF3E4A"/><path d="M0,12 l11,13 l-11,13 l-11,-13Z" fill="#FFA43A"/><path d="M0,42 l11,13 l-11,13 l-11,-13Z" fill="#4AE07A"/><path d="M0,72 l11,13 l-11,13 l-11,-13Z" fill="#FFE24A"/></g>
+  </g>
+  <!-- алақан мен саусақтар (көрерменге созылған) -->
+  <g>
+    <g fill="none" stroke="#160C22" stroke-width="66"><path d="M975,490 L962,398"/><path d="M915,500 L842,418"/><path d="M895,540 L798,505"/><path d="M898,585 L806,602"/><path d="M915,625 L856,676"/></g>
+    <ellipse cx="930" cy="560" rx="84" ry="96" fill="#160C22"/>
+    <g fill="none" stroke="#F2B21A" stroke-width="52"><path d="M975,490 L962,398"/><path d="M915,500 L842,418"/><path d="M895,540 L798,505"/><path d="M898,585 L806,602"/><path d="M915,625 L856,676"/></g>
+    <ellipse cx="930" cy="560" rx="76" ry="88" fill="#F2B21A"/>
+    <path d="M880,520 C905,560 905,600 890,625 M915,505 C940,530 960,560 965,600" fill="none" stroke="#5A4380" stroke-width="5"/>
+    <g fill="none" stroke="#5A4380" stroke-width="5"><path d="M870,452 l12,14"/><path d="M836,512 l16,4"/><path d="M842,600 l16,-2"/><path d="M872,662 l12,-10"/><path d="M962,440 l4,16"/></g>
+    <g fill="#FFE070" opacity="0.9"><ellipse cx="962" cy="398" rx="13" ry="10"/><ellipse cx="842" cy="418" rx="13" ry="10"/><ellipse cx="798" cy="505" rx="13" ry="10"/><ellipse cx="806" cy="602" rx="13" ry="10"/><ellipse cx="856" cy="676" rx="13" ry="10"/></g>
+  </g>
+  <circle cx="930" cy="560" r="70" fill="#FFC86A" opacity="0.3" filter="url(#softglow)" stroke="none"/>
+
+  <!-- БАС -->
+  <path d="M1268,300 C1262,200 1310,140 1392,138 C1476,140 1522,200 1516,300 C1514,360 1500,410 1470,440 C1440,462 1344,462 1314,440 C1284,410 1270,360 1268,300Z" fill="url(#skin)" stroke-width="7"/>
+  <!-- құлақтар -->
+  <path d="M1272,280 C1244,270 1238,320 1262,345 C1268,350 1276,340 1278,330Z" fill="#7864AC" stroke-width="6"/>
+  <path d="M1512,280 C1540,270 1546,320 1522,345 C1516,350 1508,340 1506,330Z" fill="#6A5698" stroke-width="6"/>
+  <!-- бас сүйек жарқылы мен тыртық -->
+  <ellipse cx="1360" cy="175" rx="50" ry="20" fill="#C4B4EC" opacity="0.55" stroke="none" transform="rotate(-12 1360 175)"/>
+  
+  <!-- маңдай әжімдері -->
+  <path d="M1330,215 C1360,205 1420,205 1452,215 M1344,235 C1370,227 1410,227 1438,235" fill="none" stroke="#5A4380" stroke-width="5"/>
+  <path d="M1300,420 C1320,470 1360,498 1392,500 C1424,498 1464,470 1484,420 C1470,440 1440,452 1392,456 C1344,452 1314,440 1300,420Z" fill="#8E6EAE" stroke-width="6"/>
+  <path d="M1345,470 C1370,482 1414,482 1440,470 M1355,486 C1375,494 1410,494 1430,486" fill="none" stroke="#4E3A76" stroke-width="5"/>
+  <path d="M1392,456 L1392,498 M1360,460 L1364,494 M1424,460 L1420,494" stroke="#4E3A76" stroke-width="4" fill="none"/>
+  <!-- ашық ауыз (айқай) -->
+  <path d="M1340,396 C1360,402 1424,402 1444,396 C1450,428 1436,456 1392,458 C1348,456 1334,428 1340,396Z" fill="#5A0E1E" stroke-width="5"/>
+  <path d="M1345,399 C1370,404 1414,404 1439,399 L1436,413 C1410,416 1374,416 1348,413Z" fill="#F4F0F6" stroke-width="3"/>
+  <path d="M1362,450 C1380,454 1404,454 1422,450 L1418,440 C1400,444 1384,444 1366,440Z" fill="#E8E2EE" stroke-width="3"/>
+  <ellipse cx="1392" cy="436" rx="26" ry="8" fill="#B23A4A" stroke="none"/>
+  <!-- мұрын -->
+  <path d="M1380,300 C1376,330 1362,340 1366,352 C1376,362 1408,362 1418,352 C1422,340 1408,330 1404,300" fill="#7864AC" stroke-width="5"/>
+  <path d="M1370,352 C1378,346 1384,346 1388,352 M1396,352 C1400,346 1406,346 1414,352" fill="none" stroke-width="4"/>
+  <!-- ашулы қастар мен жарқыраған көздер -->
+  <path d="M1300,252 L1378,282 L1372,262 L1306,236Z" fill="#6A4E96" stroke-width="5"/>
+  <path d="M1484,252 L1406,282 L1412,262 L1478,236Z" fill="#6A4E96" stroke-width="5"/>
+  <path d="M1312,272 C1330,262 1358,270 1372,288 C1350,298 1326,294 1312,272Z" fill="#1A0E26" stroke="none"/>
+  <path d="M1472,272 C1454,262 1426,270 1412,288 C1434,298 1458,294 1472,272Z" fill="#1A0E26" stroke="none"/>
+  <g filter="url(#glow)" stroke="none">
+    <path d="M1318,276 C1334,268 1356,274 1366,287 C1348,293 1330,290 1318,276Z" fill="#9FD0FF"/>
+    <path d="M1466,276 C1450,268 1428,274 1418,287 C1436,293 1454,290 1466,276Z" fill="#9FD0FF"/>
+  </g>
+  <circle cx="1346" cy="281" r="5" fill="#0A1A3A" stroke="none"/><circle cx="1438" cy="281" r="5" fill="#0A1A3A" stroke="none"/>
+  <!-- бет сызықтары -->
+  <path d="M1330,320 C1325,345 1330,370 1340,385 M1454,320 C1459,345 1454,370 1444,385" fill="none" stroke="#5A4380" stroke-width="5"/>
+</g>
+
+<!-- шаң мен ұшқындар -->
+<g fill="#FFD49A" id="sparks" opacity="0.9"></g>
+<!-- жердегі қирандылар -->
+<g stroke="#120A1C" stroke-width="5" stroke-linejoin="round">
+  <path d="M820,1080 L840,990 L900,960 L960,1000 L1010,970 L1050,1010 L1080,1080Z" fill="#3A2A44"/>
+  <path d="M1700,1080 L1730,980 L1790,950 L1850,990 L1920,960 L1920,1080Z" fill="#3A2A44"/>
+</g>
+
+<!-- ================= СОЛ ЖАҚ: БАЛАЛАР БӨЛМЕСІ ================= -->
+<g filter="url(#shadow)">
+<g clip-path="url(#leftClip)">
+  <rect width="920" height="1080" fill="url(#wall)"/>
+  <!-- терезе -->
+  <rect x="26" y="96" width="330" height="470" rx="10" fill="#9A5E2C" stroke="#5A3418" stroke-width="6"/>
+  <rect x="48" y="118" width="286" height="426" fill="url(#winSky)"/>
+  <g fill="#fff" opacity="0.95"><ellipse cx="120" cy="230" rx="60" ry="24"/><ellipse cx="160" cy="214" rx="40" ry="26"/><ellipse cx="260" cy="330" rx="56" ry="20"/><ellipse cx="290" cy="318" rx="34" ry="20"/></g>
+  <path d="M48,470 C110,430 190,450 334,420 L334,544 L48,544Z" fill="#5E9A4E"/>
+  <path d="M48,500 C140,480 220,500 334,480 L334,544 L48,544Z" fill="#4A8240"/>
+  <path d="M191,118 L191,544 M48,330 L334,330" stroke="#9A5E2C" stroke-width="12"/>
+  <!-- перде -->
+  <path d="M0,80 C40,180 10,300 40,420 C60,500 30,560 50,620 L0,620Z" fill="#F4A07A" stroke="#C0663E" stroke-width="5"/>
+  <path d="M340,80 C390,180 360,300 392,420 C410,500 380,560 400,620 L452,620 C430,520 470,300 420,80Z" fill="#F4A07A" stroke="#C0663E" stroke-width="5"/>
+  <path d="M0,74 L470,74" stroke="#8A4E22" stroke-width="12" stroke-linecap="round"/>
+  <!-- шам -->
+  <circle cx="90" cy="650" r="190" fill="url(#lampG)"/>
+  <path d="M40,600 L140,600 L120,680 L60,680Z" fill="#FFE29A" stroke="#B87A2E" stroke-width="5"/>
+  <rect x="84" y="680" width="12" height="70" fill="#8A5A2A"/>
+  <!-- сурет (ғарыш) -->
+  <g transform="translate(560,130) rotate(2)">
+    <rect width="200" height="240" fill="#8A5428" stroke="#4A2A12" stroke-width="6"/>
+    <rect x="16" y="16" width="168" height="208" fill="#24305A"/>
+    <circle cx="100" cy="120" r="44" fill="#F2A04A" stroke="#1A1430" stroke-width="5"/>
+    <ellipse cx="100" cy="120" rx="76" ry="14" fill="none" stroke="#F6D88A" stroke-width="6" transform="rotate(-18 100 120)"/>
+    <g fill="#FFF3B0"><circle cx="40" cy="44" r="4"/><circle cx="150" cy="60" r="5"/><circle cx="60" cy="190" r="4"/><circle cx="160" cy="190" r="3"/></g>
+  </g>
+  <!-- ілмек ойыншық -->
+  <g stroke="#8A5A2A" stroke-width="4">
+    <path d="M470,30 L470,70" fill="none"/>
+    <path d="M380,110 C400,70 540,70 560,110" fill="#F2A050" stroke="#9A5A22" stroke-width="10"/>
+    <path d="M395,104 L395,250 M470,80 L470,320 M548,104 L548,240" fill="none" stroke="#7A5A3A" stroke-width="3"/>
+  </g>
+  <path d="M395,248 l12,26 l28,4 l-20,20 l5,28 l-25,-14 l-25,14 l5,-28 l-20,-20 l28,-4Z" fill="#FFD23A" stroke="#B07A10" stroke-width="5" transform="translate(0,-6)"/>
+  <path d="M556,236 a46,46 0 1 0 30,80 a36,36 0 1 1 -30,-80Z" fill="#FFD23A" stroke="#B07A10" stroke-width="5"/>
+  <g fill="#fff" stroke="#9AA4B8" stroke-width="4"><ellipse cx="455" cy="340" rx="26" ry="20"/><ellipse cx="485" cy="334" rx="24" ry="22"/><ellipse cx="470" cy="352" rx="40" ry="16"/></g>
+  <!-- бесік (артқы бөлігі) -->
+  <rect x="0" y="560" width="900" height="30" fill="url(#wood)" opacity="0.6"/>
+
+  <!-- БАЛА -->
+  <g stroke="#3A2016" stroke-linejoin="round" stroke-linecap="round" transform="translate(40,60) scale(0.9)">
+    <!-- дене -->
+    <path d="M200,760 C200,700 260,670 360,670 C460,670 520,700 520,760 L540,1080 L180,1080Z" fill="url(#onesie)" stroke-width="7"/>
+    <path d="M300,690 C320,720 400,720 420,690" fill="none" stroke="#4A78B8" stroke-width="6"/>
+    <g fill="#E8F2FF" stroke-width="3"><circle cx="360" cy="760" r="9"/><circle cx="360" cy="810" r="9"/><circle cx="360" cy="860" r="9"/></g>
+    <!-- бас -->
+    <circle cx="358" cy="500" r="190" fill="url(#babySkin)" stroke-width="7"/>
+    <ellipse cx="172" cy="520" rx="34" ry="44" fill="#F7C3A0" stroke-width="6"/>
+    <ellipse cx="544" cy="520" rx="34" ry="44" fill="#EDB494" stroke-width="6"/>
+    <path d="M178,505 C168,515 170,535 182,540" fill="none" stroke="#C98466" stroke-width="5"/>
+    <!-- шаш -->
+    <path d="M182,450 C170,330 260,290 360,300 C470,300 548,360 534,460 C510,420 470,390 430,392 C452,360 430,346 410,360 C400,330 370,330 360,360 C330,340 300,350 300,380 C260,370 230,400 220,440 C206,440 192,446 182,450Z" fill="#7A4A2A" stroke-width="6"/>
+    <path d="M360,302 C340,270 380,250 400,270 C380,262 370,280 378,300" fill="#7A4A2A" stroke-width="6"/>
+    <path d="M260,340 C300,320 340,318 370,326" fill="none" stroke="#A06A42" stroke-width="7"/>
+    <!-- қастар (таңырқау) -->
+    <path d="M250,420 C270,398 300,394 320,404 M400,398 C420,388 452,392 470,412" fill="none" stroke="#7A4A2A" stroke-width="8"/>
+    <!-- көздер, жоғары-оңға қарап тұр -->
+    <ellipse cx="290" cy="485" rx="50" ry="56" fill="#fff" stroke-width="6"/>
+    <ellipse cx="430" cy="480" rx="50" ry="56" fill="#fff" stroke-width="6"/>
+    <circle cx="306" cy="466" r="32" fill="#5A3420" stroke="none"/><circle cx="446" cy="461" r="32" fill="#5A3420" stroke="none"/>
+    <circle cx="310" cy="462" r="20" fill="#1A0E08" stroke="none"/><circle cx="450" cy="457" r="20" fill="#1A0E08" stroke="none"/>
+    <circle cx="320" cy="450" r="10" fill="#fff" stroke="none"/><circle cx="460" cy="445" r="10" fill="#fff" stroke="none"/>
+    <circle cx="300" cy="476" r="5" fill="#fff" stroke="none"/><circle cx="440" cy="471" r="5" fill="#fff" stroke="none"/>
+    <!-- бет -->
+    <ellipse cx="232" cy="570" rx="44" ry="26" fill="#FF8A8A" opacity="0.45" stroke="none"/>
+    <ellipse cx="488" cy="566" rx="44" ry="26" fill="#FF8A8A" opacity="0.45" stroke="none"/>
+    <path d="M352,540 C346,552 352,562 366,560" fill="none" stroke="#C98466" stroke-width="5"/>
+    <ellipse cx="372" cy="612" rx="24" ry="30" fill="#8A2A2A" stroke-width="6"/>
+    <ellipse cx="372" cy="626" rx="14" ry="10" fill="#E86A6A" stroke="none"/>
+    <!-- қолдар бесік тұтқасында -->
+    <g fill="#F7C3A0" stroke-width="6">
+      <path d="M210,760 C200,730 250,720 270,740 C290,736 300,760 290,780 L220,786Z"/>
+      <path d="M470,758 C468,732 520,722 536,748 C552,750 556,774 540,786 L478,786Z"/>
+      <path d="M232,742 l0,22 M252,738 l0,24 M270,742 l0,22 M492,740 l0,22 M512,738 l0,24 M530,744 l0,22" fill="none" stroke="#C98466" stroke-width="4"/>
+    </g>
+  </g>
+  <!-- бесік (алдыңғы бөлігі) -->
+  <g stroke="#5A3418" stroke-width="5">
+    <rect x="-10" y="770" width="940" height="44" rx="12" fill="url(#wood)"/>
+    <g fill="url(#woodV)">
+      <rect x="20" y="812" width="34" height="280"/><rect x="120" y="812" width="34" height="280"/><rect x="220" y="812" width="34" height="280"/><rect x="320" y="812" width="34" height="280"/>
+      <rect x="420" y="812" width="34" height="280"/><rect x="520" y="812" width="34" height="280"/><rect x="620" y="812" width="34" height="280"/><rect x="720" y="812" width="34" height="280"/>
+    </g>
+  </g>
+  <path d="M0,780 L920,780" stroke="#F2C48A" stroke-width="6" opacity="0.7"/>
+  <!-- ойыншықтар -->
+  <g stroke="#3A2016" stroke-width="5" stroke-linejoin="round">
+    <!-- аю -->
+    <circle cx="40" cy="850" r="34" fill="#9A5E34"/><circle cx="130" cy="850" r="34" fill="#9A5E34"/>
+    <circle cx="85" cy="910" r="72" fill="#A8683A"/>
+    <ellipse cx="85" cy="935" rx="32" ry="24" fill="#E0B080"/>
+    <circle cx="62" cy="900" r="8" fill="#1A0E08"/><circle cx="108" cy="900" r="8" fill="#1A0E08"/>
+    <ellipse cx="85" cy="926" rx="10" ry="7" fill="#1A0E08"/>
+    <path d="M70,950 C80,960 90,960 100,950" fill="none" stroke-width="4"/>
+    <!-- машина -->
+    <path d="M30,1030 L50,990 L130,985 L160,1015 L200,1020 L205,1060 L25,1060Z" fill="#E8302E"/>
+    <path d="M62,996 L120,992 L140,1015 L58,1018Z" fill="#9AD8F8"/>
+    <circle cx="65" cy="1062" r="20" fill="#222"/><circle cx="170" cy="1062" r="20" fill="#222"/>
+    <!-- доп -->
+    <circle cx="610" cy="1020" r="70" fill="#F2E6C8"/>
+    <path d="M548,990 C580,1040 640,1060 676,1040 L672,1010 C640,1030 590,1010 560,970Z" fill="#3A8AD8" stroke-width="4"/>
+    <path d="M570,960 C600,950 640,960 660,980 L650,965 C630,950 590,945 572,955Z" fill="#F2C430" stroke-width="4"/>
+  </g>
+  <!-- жылы жарық -->
+  <rect width="920" height="1080" fill="#FFB060" opacity="0.08"/>
+</g>
+<!-- жыртық шекара -->
+<use href="#tear" fill="none" stroke="#FFF4E0" stroke-width="10" filter="url(#glow)"/>
+</g>
+
+<!-- «0 ЖАС» белгісі -->
+<g transform="translate(70,70) rotate(-5)">
+  <path d="M-10,8 L300,0 L318,30 L306,62 L322,100 L296,128 L-6,134 L-20,100 L-6,66 L-22,30Z" fill="#FF8A1A" filter="url(#rough2)"/>
+  <path d="M4,16 L286,10 L300,36 L290,64 L304,98 L282,120 L8,124 L-4,96 L8,66 L-6,38Z" fill="#111"/>
+  <text x="148" y="96" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="78" fill="#fff">0 ЖАС</text>
+</g>
+
+<!-- ================= АТАУ ================= -->
+<g transform="rotate(-4 1360 880)">
+  <!-- қызыл жағынды -->
+  <g filter="url(#rough)">
+    <path d="M820,790 L1880,770 L1905,820 L1890,880 L1905,950 L1870,1030 L840,1050 L810,990 L830,930 L800,860Z" fill="url(#redBrush)"/>
+    <path d="M830,790 L1500,770 L1490,800 L840,815Z" fill="#FF4A50" opacity="0.5"/>
+  </g>
+  <!-- ТАНОС -->
+  <g font-family="Oswald" font-weight="700" text-anchor="middle">
+    <text x="1376" y="884" font-size="290" letter-spacing="6" fill="#2A0406" stroke="#2A0406" stroke-width="34" stroke-linejoin="round">ТАНОС</text>
+    <text x="1366" y="870" font-size="290" letter-spacing="6" fill="#8A1A08" stroke="#2A0406" stroke-width="22" stroke-linejoin="round">ТАНОС</text>
+    <text x="1360" y="862" font-size="290" letter-spacing="6" fill="url(#gold)" stroke="#1A0204" stroke-width="10" stroke-linejoin="round" paint-order="stroke">ТАНОС</text>
+  </g>
+  <!-- БОЛЫП ТУЫЛСАҢ ШЕ? -->
+  <g font-family="Oswald" font-weight="700" text-anchor="middle" letter-spacing="2">
+    <text x="1344" y="1012" font-size="112" fill="#111" stroke="#111" stroke-width="22" stroke-linejoin="round">БОЛЫП ТУЫЛСАҢ ШЕ<tspan font-size="150">?</tspan></text>
+    <text x="1340" y="1006" font-size="112" fill="#fff" stroke="#111" stroke-width="6" paint-order="stroke">БОЛЫП ТУЫЛСАҢ ШЕ<tspan font-size="150" fill="#F21A24">?</tspan></text>
+  </g>
+</g>
+<rect width="1920" height="1080" fill="url(#vig)"/>
+<script>
+  // жұлдыздар мен ұшқындар (тұрақты кездейсоқ)
+  let s = 7; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  let h = ''; for (let i = 0; i < 90; i++) h += `<circle cx="${(880 + r() * 1040).toFixed(0)}" cy="${(r() * 560).toFixed(0)}" r="${(0.8 + r() * 2.2).toFixed(1)}" opacity="${(0.4 + r() * 0.6).toFixed(2)}"/>`;
+  document.getElementById('stars').innerHTML = h;
+  h = ''; for (let i = 0; i < 40; i++) h += `<circle cx="${(900 + r() * 1000).toFixed(0)}" cy="${(80 + r() * 700).toFixed(0)}" r="${(1.5 + r() * 3.5).toFixed(1)}" opacity="${(0.3 + r() * 0.7).toFixed(2)}"/>`;
+  document.getElementById('sparks').innerHTML = h;
+</script>
+</svg></body></html>
