@@ -1,0 +1,36 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter Display Black,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,7,3,8,60,60,1330,1
+Style: Top,Inter Display Black,88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,9,4,8,40,40,250,1
+Style: Top2,Inter Display Black,104,&H004AE87C,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,11,5,8,40,40,360,1
+Style: Cta,Inter Display Black,46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,5,2,8,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:42.00,Top,,0,0,0,,ЕГЕР СЕН
+Dialogue: 0,0:00:00.00,0:00:42.00,Top2,,0,0,0,,{\fad(0,0)}ХАЛК БОЛСАҢ? 2
+Dialogue: 0,0:00:00.00,0:00:42.00,Cta,,0,0,0,,ТОЛЫҚ ВИДЕО — АРНАДА
+Dialogue: 1,0:00:00.00,0:00:00.05,Sub,,0,0,0,,Ол ешкімді өлтірмейді».
+Dialogue: 1,0:00:00.09,0:00:02.69,Sub,,0,0,0,,Шынында да, сен ешкімді\Nөлтірмейсің.
+Dialogue: 1,0:00:02.73,0:00:05.26,Sub,,0,0,0,,Сенің кегің — тек\Nтөртеуіне.
+Dialogue: 1,0:00:05.73,0:00:08.77,Sub,,0,0,0,,Бірінші болып темір\Nсауытты өнертапқыш\Nкеледі.
+Dialogue: 1,0:00:08.81,0:00:10.05,Sub,,0,0,0,,Алып роботпен.
+Dialogue: 1,0:00:10.09,0:00:13.21,Sub,,0,0,0,,Сен роботты қаңылтыр\Nқорап сияқты жыртасың.
+Dialogue: 1,0:00:13.25,0:00:15.33,Sub,,0,0,0,,Екінші — сиқыршы.
+Dialogue: 1,0:00:15.37,0:00:17.73,Sub,,0,0,0,,Ол сені сиқырлы\Nшынжырмен байлайды.
+Dialogue: 1,0:00:17.77,0:00:20.61,Sub,,0,0,0,,Бірақ ашу кез келген\Nсиқырдан күшті.
+Dialogue: 1,0:00:20.65,0:00:24.04,Sub,,0,0,0,,Үшінші батыр ғарыштағы\Nспутниктен сәуле
+Dialogue: 1,0:00:24.08,0:00:24.97,Sub,,0,0,0,,жібереді.
+Dialogue: 1,0:00:25.01,0:00:27.33,Sub,,0,0,0,,Сен сәуленің астында\Nтізерлейсің...
+Dialogue: 1,0:00:27.37,0:00:29.65,Sub,,0,0,0,,содан кейін орныңнан\Nтұрасың.
+Dialogue: 1,0:00:29.69,0:00:31.65,Sub,,0,0,0,,Сен аспаннан құлап\Nтүсесің.
+Dialogue: 1,0:00:31.69,0:00:33.33,Sub,,0,0,0,,Бүкіл көше дірілдейді.
+Dialogue: 1,0:00:33.37,0:00:36.89,Sub,,0,0,0,,Бір шапалақ — және\Nтөртінші батыр көшенің
+Dialogue: 1,0:00:36.93,0:00:38.29,Sub,,0,0,0,,арғы шетіне ұшады.
+Dialogue: 1,0:00:38.33,0:00:41.26,Sub,,0,0,0,,Әлемнің ең мықты төрт\Nбатыры жеңілді.

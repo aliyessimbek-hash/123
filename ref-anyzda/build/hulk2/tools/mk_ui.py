@@ -1,0 +1,23 @@
+# h2_ui.js = hk_ui.js (барлық ескі сахналар) + ui_mid.js (жаңа сахналар, кейбіреуін ауыстырады)
+src = open('/home/user/123/engine/scenes/hk_ui.js', encoding='utf-8').read()
+mid = open('/home/user/123/ref-anyzda/build/hulk2/tools/ui_mid.js', encoding='utf-8').read()
+def rep(a, b, cnt=1):
+    global src
+    n = src.count(a); assert n == cnt, (n, a[:80]); src = src.replace(a, b)
+rep('// «Халк»: UI-сцены', '// «Халк 2»: UI-сцены (tools/mk_ui.py жасайды)')
+rep("const BIG = (code, outfit) => code === 'g'", "const BIG = (code, outfit) => (code === 'w' && outfit !== 'law') || code === 'o' || (code === 'x' && ['stone', 'horn'].includes(outfit)) || code === 'g'")
+rep("const scOf = (code, outfit) => BIG(code, outfit) ? 1.3 : 1;", "const scOf = (code, outfit) => BIG(code, outfit) ? (code === 'w' ? 1.08 : code === 'x' ? 1.12 : 1.3) : 1;")
+rep("function fig(code, expr, pose, outfit, x, y, S, t, o = {}) { return", "function fig(code, expr, pose, outfit, x, y, S, t, o = {}) { if (code === 'g' && !outfit && window.H2_GOUT) outfit = window.H2_GOUT; return")
+rep("  if (code === 'r' && outfit === 'red') {", "  if (code === 'o') { back += `<circle cx=\"960\" cy=\"560\" r=\"${f1(620 + 40 * Math.sin(t * 3))}\" fill=\"url(#redG)\" opacity=\"0.7\"/>`; front += `<rect width=\"${W}\" height=\"${H}\" fill=\"url(#vigR)\" opacity=\"0.6\"/>` + embers(t, '#FF8A5A', 18, 4); }\n  if (code === 'w' && outfit !== 'law' && expr !== 'sad') back += `<circle cx=\"960\" cy=\"560\" r=\"${f1(560 + 30 * Math.sin(t * 4))}\" fill=\"url(#greenG)\" opacity=\"0.55\"/>`;\n  if (code === 'r' && outfit === 'red') {")
+rep("chip(370, 'БАСҚАРАМ', '#2E8A2A'", "chip(370, 'КЕШІРЕМ', '#2E8A2A'")
+rep("chip(1550, 'ЕРІК БЕРЕМ', '#C8202F'", "chip(1550, 'КЕК АЛАМ', '#C8202F'")
+rep("T(0, 17, 'АРНАҒА ЖАЗЫЛ',", "T(0, 17, '3-БӨЛІМ? «ТАҒЫ»',")
+rep("const vq = clamp(q / 1.0); s += fig('v', 'shock', '', ''", "const vq = clamp(q / 1.0); s += fig(sh.chars.length ? sh.chars[0][0] : 'v', 'shock', '', sh.chars.length ? 'shadow' : ''")
+rep("  const sh = shotAt(t), lt = t - sh.t0, flags = sh.flags || [];\n", "  const sh = shotAt(t), lt = t - sh.t0, flags = sh.flags || [];\n  window.H2_GOUT = ''; for (const [a, b, o] of ((TL.cfg && TL.cfg.gout) || [])) if (sh.sec >= a && sh.sec <= b) window.H2_GOUT = o;\n")
+rep("const NOVIG = ['title', 'black', 'endcard', 'thumb', 'count', 'map', 'monitor', 'memory', 'gamma', 'morph'];", "const NOVIG = ['title', 'black', 'endcard', 'thumb', 'count', 'map', 'monitor', 'memory', 'gamma', 'morph', 'morph2', 'recap', 'heat', 'blood', 'holo', 'boom', 'ultim', 'crowd', 'quake', 'portal', 'grave'];")
+rep("  if (sh.flags.includes('mindbg')) return 'mind';", "  if (sh.flags.includes('mindbg')) return 'mind';\n  if (sh.args && sh.args[0] && BG[sh.args[0]]) return sh.args[0];")
+rep("    if (truckStop) { const hx", "    if (pose === 'lift' && p.code === 'w' && (sh.args || []).includes('truck')) { const hy = p.y - (sp.leg + sp.torso + sp.neck + sp.ry * 2 + 40) * p.sc, wob = Math.sin(t * 5) * 5; post += `<g transform=\"translate(${f1(p.x)},${f1(hy + wob)}) rotate(${f1(-4 + Math.sin(t * 1.3) * 3)})\">${truck(0, 0, 0.9, '#2E6AB8')}</g>`; }\n    if (truckStop) { const hx")
+a = src.index('const EXTRA_DEFS')
+src = src[:a] + mid + '\n' + src[a:]
+open('/home/user/123/engine/scenes/h2_ui.js', 'w', encoding='utf-8').write(src)
+print('ok', len(src))
