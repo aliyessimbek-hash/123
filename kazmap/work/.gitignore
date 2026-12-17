@@ -17,3 +17,7 @@ public/hist5/t/
 public/hist5/*.mp3
 public/hist5/*.wav
 data_hist/fetch5.log
+public/hist6/t/
+public/hist6/*.mp3
+public/hist6/*.wav
+materials/hist06/raw/
